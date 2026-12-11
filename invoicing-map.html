@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>SNAP E&amp;T Provider Invoicing Map</title>
+<title>Provider Invoicing Process Map · Illustrative example</title>
+<meta name="claude:search" content="Interactive provider invoicing process map, illustrative example, for a SNAP Employment and Training program in a fictional state. Swimlane flowchart of how a provider invoice is reviewed, paid and reimbursed across two agencies, with correction loops, time estimates and opportunities to explore. Also called a process flow or swimlane diagram.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap">
@@ -179,27 +180,31 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
 .back { justify-self: start; font-size: .92rem; font-weight: 600; color: var(--blue2); text-decoration: none; }
 .back:hover { text-decoration: underline; }
 .back:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.agencies { display: grid; gap: 6px; max-width: 82ch; font-size: 1rem; line-height: 1.45; }
+.agencies .sw { display: inline-block; width: 12px; height: 12px; margin-right: 8px; vertical-align: -1px; }
 </style>
 </head>
 <body>
 <header class="wrap top">
   <div class="frame" aria-hidden="true"></div>
   <a class="back" href="index.html">← All SNAP E&amp;T process maps</a>
-  <div class="banner">Final version based on the October 2 working session, follow-up and provider interviews, and LA Works and LDH feedback.</div>
-  <div class="eyebrow">LDH &amp; Louisiana Works · SNAP E&amp;T Operational Assessment</div>
+  <div class="banner">Illustrative example. Alder is a fictional state. This map is based on a real engagement; agency, system and place names and some details have been changed.</div>
+  <div class="eyebrow">Alder · SNAP E&amp;T Operational Assessment</div>
   <h1>Provider Invoicing Process Map</h1>
-  <p class="lede">How a SNAP E&amp;T provider goes from delivering a service to getting paid, and how Louisiana Works is then reimbursed by LDH. This reflects the process as staff described it in the October 2 working session, including steps that are already changing or planned to change.</p>
+  <p class="lede">How a SNAP E&amp;T provider goes from delivering a service to getting paid, and how Workforce Development is then reimbursed by Human Services. This reflects the process as staff described it in a working session and follow-up interviews, including steps that are already changing or planned to change.</p>
   <div class="meta">
-    <span class="status">Final</span>
-    <span>Working session: Friday, October 2, 2026</span>
-    <span>Validated: Friday, October 30, 2026</span>
+    <span class="status">Illustrative example</span>
     <span>Prepared by Third Sector Capital Partners</span>
+  </div>
+  <div class="agencies" aria-label="Who runs SNAP E&amp;T in Alder">
+    <div><span class="sw" style="background:#00A76F" aria-hidden="true"></span><b>Human Services</b> (Alder Department of Human Services) determines SNAP eligibility and holds the federal E&amp;T funds.</div>
+    <div><span class="sw" style="background:#0086AE" aria-hidden="true"></span><b>Workforce Development</b> (Alder Department of Workforce Development) runs E&amp;T day to day and pays providers.</div>
   </div>
   <div class="scope">
     <div><b>Starts</b>A provider delivers an allowable service or pays a participant cost up front, and begins an invoice for reimbursement.</div>
-    <div><b>Ends</b>The provider has been paid and Louisiana Works has been reimbursed by LDH, so the expenditure is reconciled.</div>
+    <div><b>Ends</b>The provider has been paid and Workforce Development has been reimbursed by Human Services, so the expenditure is reconciled.</div>
   </div>
-  <p class="hdnote"><b>Note:</b> The Monday board is updated at every step as an invoice moves through review and payment.</p>
+  <p class="hdnote"><b>Note:</b> The tracking board is updated at every step as an invoice moves through review and payment.</p>
 </header>
 
 <section class="wide" aria-label="Process map">
@@ -258,7 +263,7 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
 
 <section class="wrap block" aria-labelledby="h-time">
   <h2 id="h-time">Estimated time per invoice</h2>
-  <p class="sub">These are estimates staff gave in the October 2 session and in feedback on the map, not measured times. Each assumes uninterrupted work on one provider invoice; reviewers noted that is rare, so elapsed time is usually longer. Only steps with a stated estimate are listed.</p>
+  <p class="sub">These are estimates staff gave in the working session and in feedback on the map, not measured times. Each assumes uninterrupted work on one provider invoice; reviewers noted that is rare, so elapsed time is usually longer. Only steps with a stated estimate are listed.</p>
   <div class="timegrid">
     <div class="tablewrap">
       <table>
@@ -269,17 +274,17 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
     </div>
     <div class="figs">
       <h3 class="figs-h">Other estimates we heard</h3>
-      <div class="fig"><div class="num">90%+</div><p>Estimated share of invoices reaching final review that are returned to the provider for corrections.</p><p class="muted">LA Works final reviewer</p></div>
-      <div class="fig"><div class="num">9 in 10</div><p>Estimated share of corrected invoices that come back as a whole new packet instead of only the items requested.</p><p class="muted">LA Works first-level reviewer</p></div>
-      <div class="fig"><div class="num">40–50</div><p>Approximate number of participant reimbursements one provider's invoice may include, each matched by hand against the SNAP Works report and receipts.</p><p class="muted">LA Works first-level reviewer</p></div>
-      <div class="fig"><div class="num">99%</div><p>Estimated share of LDH review questions resolved by talking with the LA Works reviewer, without going back to the provider.</p><p class="muted">LA Works final reviewer</p></div>
+      <div class="fig"><div class="num">90%+</div><p>Estimated share of invoices reaching final review that are returned to the provider for corrections.</p><p class="muted">Workforce Development staff</p></div>
+      <div class="fig"><div class="num">9 in 10</div><p>Estimated share of corrected invoices that come back as a whole new packet instead of only the items requested.</p><p class="muted">Workforce Development staff</p></div>
+      <div class="fig"><div class="num">40–50</div><p>Approximate number of participant reimbursements one provider's invoice may include, each matched by hand against the E&T system report and receipts.</p><p class="muted">Workforce Development staff</p></div>
+      <div class="fig"><div class="num">99%</div><p>Estimated share of Human Services review questions resolved by talking with the Workforce Development reviewer, without going back to the provider.</p><p class="muted">Workforce Development staff</p></div>
     </div>
   </div>
 </section>
 
 <section class="wrap block" aria-labelledby="h-q">
   <h2 id="h-q">Opportunities to explore</h2>
-  <p class="sub">Ideas raised during the mapping for LDH and Louisiana Works to consider. Select a step name to find it on the map.</p>
+  <p class="sub">Ideas raised during the mapping for Human Services and Workforce Development to consider. Select a step name to find it on the map.</p>
   <ol class="qlist" id="qListImprove"></ol>
 </section>
 
@@ -289,13 +294,13 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
     <ul>
       <li>Provider procurement, contracting and onboarding</li>
       <li>Participant eligibility determination</li>
-      <li>SNAP Works system redesign</li>
+      <li>E&T system redesign</li>
       <li>Budget setting</li>
     </ul>
   </div>
 </section>
 
-<footer class="wrap"><span>Third Sector Capital Partners</span><span>Final version</span></footer>
+<footer class="wrap"><span>Third Sector Capital Partners</span><span>Illustrative example</span></footer>
 
 <script>
 (function () {
@@ -304,40 +309,43 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
   /* ---------- content ---------- */
   var LANES = [
     { id: "prov", title: "Provider", sub: "Invoicing staff and case managers", org: "prov" },
-    { id: "cons", title: "LA Works · SNAP E&T consultants", sub: "Documentation review and corrections", org: "law" },
-    { id: "rev",  title: "LA Works · Invoice review", sub: "First-level and final review", org: "law" },
-    { id: "fis",  title: "LA Works · Fiscal", sub: "Provider payment and billing to LDH", org: "law" },
-    { id: "ldhf", title: "LDH · Fiscal", sub: "Verification, coding and approval", org: "ldh" },
-    { id: "ldhp", title: "LDH · SNAP E&T program", sub: "Program review", org: "ldh" }
+    { id: "cons", ag: "Workforce Development", title: "E&T consultants", sub: "Documentation review and corrections", org: "wd" },
+    { id: "rev",  ag: "Workforce Development", title: "Invoice review", sub: "First-level and final review", org: "wd" },
+    { id: "fis",  ag: "Workforce Development", title: "Fiscal", sub: "Provider payment and billing to Human Services", org: "wd" },
+    { id: "hsf",  ag: "Human Services", title: "Fiscal", sub: "Verification, coding and approval", org: "hs" },
+    { id: "hsp",  ag: "Human Services", title: "E&T program", sub: "Program review", org: "hs" }
   ];
   var STAGES = [
     { k: "A", name: "Provider submits", from: 0, to: 3 },
     { k: "B", name: "Consultant review", from: 4, to: 7 },
     { k: "C", name: "Invoice review", from: 8, to: 10 },
     { k: "D", name: "Provider payment", from: 11, to: 14 },
-    { k: "E", name: "Billing to LDH", from: 15, to: 16 },
-    { k: "F", name: "LDH review and reimbursement", from: 17, to: 24 }
+    { k: "E", name: "Billing to Human Services", from: 15, to: 16 },
+    { k: "F", name: "Human Services review and reimbursement", from: 17, to: 24 }
   ];
+  var WDS = "Workforce Development staff", HSS = "Human Services staff";
   var R = {
-    dir: "LA Works SNAP E&T director", mgr: "LA Works SNAP E&T manager", con: "LA Works SNAP E&T consultants", first: "LA Works first-level reviewer",
-    fin: "LA Works final reviewer", fd: "LA Works fiscal director", lf: "LDH fiscal", lp: "LDH SNAP E&T consultant",
-    fbl: "LA Works feedback on the map", fbd: "LDH feedback on the map"
+    dir: WDS, mgr: WDS, con: WDS, first: WDS,
+    fin: WDS, fd: WDS, lf: HSS, lp: HSS,
+    fbl: "Workforce Development feedback on the map", fbd: "Human Services feedback on the map"
   };
-  function it(t, by) { return { t: t, by: by }; }
+  function uniq(s) { if (!s) return s; var seen = {}, out = []; String(s).split("; ").forEach(function (p) { if (!seen[p]) { seen[p] = 1; out.push(p); } }); return out.join("; "); }
+  function laneName(l) { return (l.ag ? l.ag + " · " : "") + l.title; }
+  function it(t, by) { return { t: t, by: uniq(by) }; }
 
   var NODES = [
     { id: "n_start", lane: 0, col: 0, type: "start", label: "Provider delivers a service or pays a participant cost up front",
       who: "Provider",
       notes: [it("Start of this map. Participant costs include supportive services such as gas cards or child care assistance.")] },
-    { id: "n_snap", lane: 0, col: 1, type: "system", sys: "SNAP Works", label: "Case manager enters each supportive service in SNAP Works",
+    { id: "n_snap", lane: 0, col: 1, type: "system", sys: "E&T system", label: "Case manager enters each supportive service in the E&T system",
       who: "Provider case manager",
       notes: [it("Each item is its own entry. Four gas cards in a month means four entries, not one lump sum.", R.fin)],
       pain: [it("Entries are sometimes miscategorized, entered with the wrong amount, or lumped together. Providers can't change an entry once saved, so the E&T consultant has to correct it.", R.fin),
              it("The case manager entering services is often not the person preparing the invoice, and usually doesn't know the budget. Reimbursements requested on the invoice may not be in the system.", R.con)],
-      plan: [it("SNAP Works financial suite, pending authorization: reimbursements entered here would flow straight onto the provider's invoice, and the system would block entries over the line-item budget in real time.", R.mgr)] },
+      plan: [it("The E&T system's financial suite, pending authorization: reimbursements entered here would flow straight onto the provider's invoice, and the system would block entries over the line-item budget in real time.", R.mgr)] },
     { id: "n_packet", lane: 0, col: 2, type: "step", label: "Invoicing staff assembles the monthly invoice packet",
       who: "Provider invoicing staff",
-      notes: [it("Packet: cost reimbursement form, budget tracker, bills, timesheets for any salary claimed, proof of payment, and the participant reimbursement report run from SNAP Works."),
+      notes: [it("Packet: cost reimbursement form, budget tracker, bills, timesheets for any salary claimed, proof of payment, and the participant reimbursement report run from the E&T system."),
               it("With a two-week pay period, the same timesheet may need to be submitted two months in a row.", R.fin)],
       pain: [it("By the time participants are verified for E&T, they are often almost done with training, so providers can't build invoices for them as qualified participants.", "Verified by provider interviews"),
              it("Most providers don't run the participant reimbursement report before submitting.", R.first),
@@ -349,52 +357,52 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
       notes: [it("Invoices are due by the 15th of each month. One consultant said their providers mostly submit by then, and late ones were tied to the person who handles invoices being out.", R.con)],
       plan: [it("A provider portal exists but isn't in use yet.", R.dir + "; " + R.fin)] },
 
-    { id: "n_intake", lane: 1, col: 4, type: "system", sys: "Shared drive · Monday", label: "Assigned consultant saves the packet to the shared drive and logs it on the Monday board",
-      who: "LA Works SNAP E&T consultant assigned to the provider (about 7 to 8 consultants in all)",
-      works: [it("The Monday board tracks every provider's invoice through each review step, with notes anyone on the team can open.", R.fin)] },
-    { id: "n_report", lane: 1, col: 5, type: "system", sys: "SNAP Works", label: "Runs the participant reimbursement report from SNAP Works for every invoice",
-      who: "Assigned LA Works SNAP E&T consultant",
+    { id: "n_intake", lane: 1, col: 4, type: "system", sys: "Shared drive · Tracking board", label: "Assigned consultant saves the packet to the shared drive and logs it on the tracking board",
+      who: "E&T consultant assigned to the provider (about 7 to 8 consultants in all)",
+      works: [it("The tracking board follows every provider's invoice through each review step, with notes anyone on the team can open.", R.fin)] },
+    { id: "n_report", lane: 1, col: 5, type: "system", sys: "E&T system", label: "Runs the participant reimbursement report from the E&T system for every invoice",
+      who: "Assigned E&T consultant",
       notes: [it("The consultant runs the report even when the provider included one, because the provider's copy may have errors or may have been altered. It is saved with the invoice.", R.fbl)],
       plan: [it("With the financial suite, reimbursements would already be on the invoice, so this printed report would no longer be needed.", R.mgr)] },
     { id: "n_docreview", lane: 1, col: 6, type: "step", label: "Reviews documentation against the service month and approved budget",
-      who: "Assigned LA Works SNAP E&T consultant",
+      who: "Assigned E&T consultant",
       time: "About 1 day for a smaller provider, 1 to 2 days for a larger one, if uninterrupted. Matching the reimbursement report alone can take a full day.",
       notes: [it("Checks that every claimed item has support, falls in the service month, is allowable, and is a line item in the approved budget. Consultants do not check calculations; that happens at the next level.", R.dir),
-              it("Matches the participant reimbursement report against SNAP Works entries and the budget.", R.con)],
+              it("Matches the participant reimbursement report against the E&T system entries and the budget.", R.con)],
       pain: [it("Monthly invoices are often more than 100 pages long.", "Verified by provider interviews"),
              it("The entire process is manual, and consultants catch many errors in the invoices they review.", "Heard in follow-up interviews with staff"),
              it("Allowable expenses aren't always clearly defined. Consultants check with the invoice reviewers and wait for an answer before responding to the provider.", R.con),
              it("No template or quick reference for common questions and errors.", R.con),
              it("Review competes with other duties across several invoices at once.", R.con)] },
     { id: "d_docs", lane: 1, col: 7, type: "decision", label: "Documents complete?",
-      who: "Assigned LA Works SNAP E&T consultant",
+      who: "Assigned E&T consultant",
       notes: [it("Consultants review and request corrections. They don't approve or deny invoices.", R.con),
               it("Consultants resolve what they can with the provider first, and escalate to the invoice reviewers when they have questions.", R.con)],
       ask: [{ kind: "improve", t: "Is there a way to leave a standing note in a provider's file when they do something a bit differently and it has been approved, so later reviews see the reason and don't flag it again?" }] },
     { id: "n_fix1", lane: 0, col: 7, type: "step", sys: "Email", label: "Provider gathers missing items and re-sends (3-day window)",
-      who: "Provider, working with the LA Works SNAP E&T consultant",
+      who: "Provider, working with the Workforce Development E&T consultant",
       pain: [it("Three days often isn't enough: the case manager has to get receipts or check stubs from someone else, the one invoicing staff member is out, the office is closed, or staff have turned over.", R.con + "; " + R.dir),
              it("Back-and-forth, with the consultant in the middle relaying requests between providers and reviewers.", R.con),
              it("Some providers repeat the same errors month after month despite training. Consultants see this more with newer providers than long-standing ones.", R.dir + "; " + R.con)],
       works: [it("Providers get regular technical assistance from their consultant (often daily contact), quarterly provider meetings that walk through recent issues, an annual in-person training, and a best-practice guide.", R.dir)] },
 
-    { id: "n_first", lane: 2, col: 8, type: "step", label: "First-level review of the full packet: calculations, SNAP Works report, and supporting documents; emails comments to the final review team",
-      who: "LA Works first-level reviewer",
+    { id: "n_first", lane: 2, col: 8, type: "step", label: "First-level review of the full packet: calculations, the E&T system report, and supporting documents; emails comments to the final review team",
+      who: "First-level invoice reviewer",
       time: "3 to 4 hours for a smaller provider; a full uninterrupted day for a larger one.",
       notes: [it("Recalculates salaries, fringe, operating expenses and other charges (participant reimbursements) against the approved budget, and verifies dates on operating expenses.", R.first),
-              it("Reviews the entire invoice packet: the calculations, the SNAP Works report, and the supporting documents, to confirm they align.", R.fbl),
-              it("After the review, the first-level reviewer emails the list of edits, comments, or questions to the LA Works final review team.", R.fbl)],
-      pain: [it("Other charges is the slowest part. SNAP E&T can't pay for a participant who wasn't receiving SNAP that month, but SNAP Works doesn't stop those entries. So each reimbursement (an estimated 40 to 50 on one provider's invoice) is matched by hand against the SNAP Works report and receipts, and system delays slow this down.", R.first + "; corrected in feedback on the map"),
+              it("Reviews the entire invoice packet: the calculations, the E&T system report, and the supporting documents, to confirm they align.", R.fbl),
+              it("After the review, the first-level reviewer emails the list of edits, comments, or questions to the Workforce Development final review team.", R.fbl)],
+      pain: [it("Other charges is the slowest part. SNAP E&T can't pay for a participant who wasn't receiving SNAP that month, but the E&T system doesn't stop those entries. So each reimbursement (an estimated 40 to 50 on one provider's invoice) is matched by hand against the E&T system report and receipts, and system delays slow this down.", R.first + "; corrected in feedback on the map"),
              it("Fringe benefit calculations take the most time for the smallest amounts. One example given: three hours of calculation to confirm $1.25.", R.fin)],
       works: [it("A salary and fringe calculation spreadsheet built this fiscal year saves an estimated hour of calculation per invoice.", R.first)] },
     { id: "n_final", lane: 2, col: 9, type: "step", label: "Final review of the full invoice and every supporting document",
-      who: "LA Works final review team: three final reviewers, including the Workforce Development Contracts Unit program manager",
+      who: "Final review team: three final reviewers, including the contracts unit program manager",
       time: "3 to 4 hours for a smaller provider; about a day for a large one (a couple hundred pages), which can stay on a reviewer's desk for 2 days.",
       notes: [it("A complete review of everything submitted, including the calculations. Last check before the invoice goes to fiscal for payment.", R.fin),
-              it("Reviews all calculations, the supporting documents, and the SNAP Works report.", R.fbl),
+              it("Reviews all calculations, the supporting documents, and the E&T system report.", R.fbl),
               it("Emails one complete list of edits, comments, and questions to the consultant to share with the provider. The list combines the first-level reviewer’s comments with the final reviewer’s.", R.fbl)],
       works: [it("First-level and final reviewers talk invoices through on Teams so their comments to the provider are as specific as possible.", R.fin),
-              it("Reviewing invoices month to month shows how a provider is serving participants, and can prompt a closer look at case notes in SNAP Works.", R.fin)] },
+              it("Reviewing invoices month to month shows how a provider is serving participants, and can prompt a closer look at case notes in the E&T system.", R.fin)] },
     { id: "d_errors", lane: 2, col: 10, type: "decision", label: "Corrections needed?",
       who: "First-level and final reviewers",
       notes: [it("First-level comments travel with the invoice to final review, and anything final review finds is added, so the provider gets one combined list instead of several rounds.", R.first),
@@ -403,108 +411,107 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
       works: [it("Returns are organized by cost reimbursement form category, with the exact correction needed, so the provider only has to update the tracker and the form.", R.fin)],
       ask: [{ kind: "improve", t: "When reviewers question some items on an invoice, could the provider be paid for the rest while those items are resolved, instead of holding the whole invoice?" }] },
     { id: "n_sendfix", lane: 1, col: 10, type: "step", sys: "Email", label: "Consultant sends the correction list to the provider (due in 3 business days)",
-      who: "Assigned LA Works SNAP E&T consultant",
+      who: "Assigned E&T consultant",
       notes: [it("The final reviewer emails the complete, combined list of edits, comments, and questions to the consultant, who shares it with the provider.", R.fbl),
               it("Invoice edits are due within 3 business days.", R.fbl)] },
     { id: "n_saveedits", lane: 1, col: 9, type: "system", sys: "Shared drive · Email", label: "Consultant saves the edits to the shared drive and emails the final reviewer",
-      who: "Assigned LA Works SNAP E&T consultant",
+      who: "Assigned E&T consultant",
       notes: [it("The resubmission goes straight back to final review.", R.fbl)] },
     { id: "n_fix2", lane: 0, col: 10, type: "step", label: "Provider corrects and resubmits, often the whole packet",
-      who: "Provider, sending edits to the LA Works SNAP E&T consultant",
+      who: "Provider, sending edits to the Workforce Development E&T consultant",
       time: "Final re-review of a full resubmission: about another full day (provider size not specified; estimate given by a first-level reviewer).",
       notes: [it("The provider sends invoice edits to the consultant. Resubmissions go back to final review, not first-level review.", R.fbl)],
       pain: [it("An estimated 9 times out of 10 the provider sends a whole new packet rather than only what was asked for. Numbers shift (an added utility bill, a new reimbursement), so the invoice is re-reviewed in full and may be returned a second time.", R.first + "; " + R.fin)],
       works: [it("One-on-one Teams walk-throughs with providers, usually with their consultant included.", R.fin)] },
 
     { id: "n_tofiscal", lane: 2, col: 11, type: "step", sys: "Email", label: "Final reviewer emails the approved invoice and all supporting documents to Fiscal, and saves a copy for fiscal staff",
-      who: "LA Works final reviewer",
+      who: "Final invoice reviewer",
       notes: [it("Once the final reviewer approves the invoice, they email the invoice and all supporting documents to Fiscal: the fiscal payables mailbox, with the fiscal director copied.", R.fin),
-              it("After sending it to LA Works fiscal, the final reviewer also saves a copy of the approved invoice and supporting documents for the fiscal staff.", R.fbl)] },
+              it("After sending it to the fiscal team, the final reviewer also saves a copy of the approved invoice and supporting documents for the fiscal staff.", R.fbl)] },
     { id: "n_fiscalin", lane: 3, col: 11, type: "step", sys: "Spreadsheets", label: "Fiscal director logs the approved total in tracking spreadsheets",
-      who: "LA Works fiscal director",
-      notes: [it("This funding doesn't follow LA Works' usual payment process, so in this first year the fiscal director tracks running monthly totals herself.", R.fd)],
+      who: "Fiscal director",
+      notes: [it("This funding doesn't follow Workforce Development's usual payment process, so for now the fiscal director tracks running monthly totals themselves.", R.fd)],
       plan: [it("The payables unit is expected to take over this tracking.", R.fd)] },
     { id: "d_cash", lane: 3, col: 12, type: "decision", label: "Cash available in fund and PO?",
-      who: "LA Works fiscal director",
-      notes: [it("LDH is the grant recipient, so LA Works pays providers first and is reimbursed later. Unlike most of LA Works' federal funds, this cash can't go negative: if the fund is short, payments won't go through.", R.fd)] },
-    { id: "n_wait", lane: 3, col: 12, row: 1, type: "step", label: "Wait for LDH reimbursement or arrange a fund loan",
-      who: "LA Works fiscal director",
+      who: "Fiscal director",
+      notes: [it("Human Services is the grant recipient, so Workforce Development pays providers first and is reimbursed later. Unlike most of Workforce Development's federal funds, this cash can't go negative: if the fund is short, payments won't go through.", R.fd)] },
+    { id: "n_wait", lane: 3, col: 12, row: 1, type: "step", label: "Wait for Human Services reimbursement or arrange a fund loan",
+      who: "Fiscal director",
       notes: [it("Providers are typically paid within 2 to 3 days of final approval. Only once has a provider not received a payment.", "Heard in follow-up")],
-      pain: [it("Payment can wait until LDH reimburses earlier payments, or until a loan from another LA Works fund is arranged. This is why there is sometimes a delay between approval and payment.", R.fd)] },
-    { id: "n_pay", lane: 3, col: 13, type: "system", sys: "LaGov", label: "Payables enters the payment in LaGov",
-      who: "LA Works payables unit",
+      pain: [it("Payment can wait until Human Services reimburses earlier payments, or until a loan from another Workforce Development fund is arranged. This is why there is sometimes a delay between approval and payment.", R.fd)] },
+    { id: "n_pay", lane: 3, col: 13, type: "system", sys: "State financial system", label: "Payables enters the payment in the state financial system",
+      who: "Payables unit",
       notes: [it("The fiscal director emails payables to release the payments. Entering the payment itself is quick.", R.fd)] },
     { id: "n_paid", lane: 0, col: 14, type: "milestone", label: "Provider receives payment",
       who: "Provider",
-      notes: [it("Milestone for the provider. The process continues until LA Works is reimbursed by LDH.")],
+      notes: [it("Milestone for the provider. The process continues until Workforce Development is reimbursed by Human Services.")],
       pain: [it("Providers say payment often arrives more than four months after the invoice was submitted, even when no errors were reported.", "Verified by provider interviews")] },
-    { id: "n_confirm", lane: 2, col: 14, type: "system", sys: "LaGov · Monday", label: "Confirms payment in LaGov; marks Paid on the Monday board",
-      who: "LA Works Workforce Development Contracts Unit program manager (final reviewer)",
-      notes: [it("Each month, looks up providers by contract number in LaGov to confirm payment, marks Paid on the Monday board, and contacts the fiscal director if a payment hasn't gone through. Issues are rare.", R.fin)] },
+    { id: "n_confirm", lane: 2, col: 14, type: "system", sys: "State financial system · Tracking board", label: "Confirms payment in the state financial system; marks Paid on the tracking board",
+      who: "Contracts unit program manager (final reviewer)",
+      notes: [it("Each month, looks up providers by contract number in the state financial system to confirm payment, marks Paid on the tracking board, and contacts the fiscal director if a payment hasn't gone through. Issues are rare.", R.fin)] },
     { id: "n_weekly", lane: 3, col: 14, type: "system", sys: "Payables report", label: "Friday payables report flags any payment that didn't go out",
-      who: "LA Works payables unit, for the fiscal director",
-      notes: [it("Added after a payment was blocked at the end of the last fiscal year. Reasons a payment can fail include a cash shortfall or a vendor on the legislative audit noncompliance list.", R.fd)],
-      works: [it("Catches a payment that didn't go out before LA Works bills LDH for it.", R.fd)] },
+      who: "Payables unit, for the fiscal director",
+      notes: [it("Added after a payment was blocked at the end of the last fiscal year. Reasons a payment can fail include a cash shortfall or a vendor on the state audit noncompliance list.", R.fd)],
+      works: [it("Catches a payment that didn't go out before Workforce Development bills Human Services for it.", R.fd)] },
 
     { id: "n_folder", lane: 3, col: 15, type: "step", sys: "OneDrive", label: "Builds a monthly OneDrive folder and summary invoice by provider",
-      who: "LA Works fiscal director",
+      who: "Fiscal director",
       notes: [it("Once a month's payments are made, all support goes into a OneDrive folder for that month (for example, a July folder holds the providers paid for July) with a summary invoice by vendor. The files are too large to email.", R.fd)],
-      ask: [{ kind: "improve", t: "LA Works bills LDH monthly. Since most errors start on the provider side and take longer to fix, would billing in batches work better if LDH could see the pipeline and know what is coming?" }] },
-    { id: "n_z8", lane: 3, col: 16, type: "system", sys: "LaGov", label: "Creates the Z8 interagency bill in LaGov and emails LDH",
-      who: "LA Works fiscal director",
-      notes: [it("The Z8 is LaGov's interagency billing document. The email tells LDH fiscal (with the LDH program lead copied) that the folder, invoice and Z8 are ready.", R.fd)] },
+      ask: [{ kind: "improve", t: "Workforce Development bills Human Services monthly. Since most errors start on the provider side and take longer to fix, would billing in batches work better if Human Services could see the pipeline and know what is coming?" }] },
+    { id: "n_bill", lane: 3, col: 16, type: "system", sys: "State financial system", label: "Creates the interagency bill in the state financial system and emails Human Services",
+      who: "Fiscal director",
+      notes: [it("The interagency bill is how one state agency bills another in the state financial system. The email tells the Human Services fiscal team (with the Human Services program lead copied) that the folder, invoice and interagency bill are ready.", R.fd)] },
 
-    { id: "n_verify", lane: 4, col: 17, type: "system", sys: "LaGov", label: "Pulls a LaGov report to confirm each provider was paid",
-      who: "LDH fiscal team",
-      notes: [it("Confirms that every payment LA Works is billing for was actually made. This is LDH's evidence to auditors that payment was verified.", R.lf)] },
+    { id: "n_verify", lane: 4, col: 17, type: "system", sys: "State financial system", label: "Pulls a state financial system report to confirm each provider was paid",
+      who: "Fiscal team",
+      notes: [it("Confirms that every payment Workforce Development is billing for was actually made. This is Human Services' evidence to auditors that payment was verified.", R.lf)] },
     { id: "d_paid", lane: 4, col: 18, type: "decision", label: "All providers paid?",
-      who: "LDH fiscal",
-      notes: [it("If everything checks out, LDH fiscal emails the program team with the LaGov report, which starts program review.", R.lf)] },
-    { id: "n_resolve", lane: 3, col: 18, type: "step", label: "Resolves the unpaid item with LDH (not needed to date)",
-      who: "LA Works fiscal director, contacted by the LDH fiscal team",
-      notes: [it("LDH fiscal would reach out to the LA Works fiscal director. This has not happened yet.", R.lf)] },
-    { id: "n_progrev", lane: 5, col: 19, type: "step", sys: "OneDrive · shared drive", label: "Reviews every invoice: SNAP Works report against supporting documents, calculations; completes checklist",
-      who: "LDH SNAP E&T consultant",
+      who: "Fiscal team",
+      notes: [it("If everything checks out, the Human Services fiscal team emails the program team with the report, which starts program review.", R.lf)] },
+    { id: "n_resolve", lane: 3, col: 18, type: "step", label: "Resolves the unpaid item with Human Services (not needed to date)",
+      who: "Workforce Development fiscal director, contacted by the Human Services fiscal team",
+      notes: [it("The Human Services fiscal team would reach out to the Workforce Development fiscal director. This has not happened yet.", R.lf)] },
+    { id: "n_progrev", lane: 5, col: 19, type: "step", sys: "OneDrive · shared drive", label: "Reviews every invoice: the E&T system report against supporting documents, calculations; completes checklist",
+      who: "Program reviewer",
       time: "Up to 5 business days, depending on the volume of the reimbursement packet.",
-      notes: [it("Downloads the invoices from OneDrive to LDH's shared drive so others can access them.", R.lp),
-              it("Reviews 100% of each invoice: checks that the SNAP Works report and the supporting documentation align, then the calculations, using a compliance checklist for each provider.", R.lp + "; corrected in feedback on the map"),
+      notes: [it("Downloads the invoices from OneDrive to the Human Services shared drive so others can access them.", R.lp),
+              it("Reviews 100% of each invoice: checks that the E&T system report and the supporting documentation align, then the calculations, using a compliance checklist for each provider.", R.lp + "; corrected in feedback on the map"),
               it("Known recurring issues are documented every month for audit, even when the invoice is approved.", R.lp)],
-      works: [it("Most invoices are clean. The LDH SNAP E&T consultant has returned two invoices: one LA Works miscalculation and one provider calculation that couldn't be followed.", R.lp)] },
+      works: [it("Most invoices are clean. The program reviewer has returned two invoices: one with a Workforce Development miscalculation and one with a provider calculation that couldn't be followed.", R.lp)] },
     { id: "d_q", lane: 5, col: 20, type: "decision", label: "Questions or discrepancies?",
-      who: "LDH SNAP E&T consultant",
-      notes: [it("LDH program staff contact the LA Works reviewer who signed off on the invoice, not the provider.", R.lp)] },
-    { id: "n_explain", lane: 2, col: 20, type: "step", label: "LDH reviewer talks it through with the LA Works reviewer who signed off",
-      who: "LDH SNAP E&T consultant with an LA Works final reviewer",
+      who: "Program reviewer",
+      notes: [it("Human Services program staff contact the Workforce Development reviewer who signed off on the invoice, not the provider.", R.lp)] },
+    { id: "n_explain", lane: 2, col: 20, type: "step", label: "Human Services reviewer talks it through with the Workforce Development reviewer who signed off",
+      who: "Human Services program reviewer with a Workforce Development final reviewer",
       works: [it("An estimated 99% of questions are resolved this way, without going back to the provider.", R.fin)] },
     { id: "n_cover", lane: 3, col: 21, type: "step", label: "Issues a corrected cover sheet with the adjusted amount",
-      who: "LA Works fiscal director",
-      notes: [it("When an amount has to be reduced, LDH fiscal tells the LA Works fiscal director, and a corrected cover sheet comes back.", R.lf + "; " + R.lp)],
-      plan: [it("Suggested: copy the LA Works fiscal director when the two program teams discuss a discrepancy, so she knows before the adjustment request arrives.", R.lf)] },
+      who: "Fiscal director",
+      notes: [it("When an amount has to be reduced, the Human Services fiscal team tells the Workforce Development fiscal director, and a corrected cover sheet comes back.", R.lf + "; " + R.lp)],
+      plan: [it("Suggested: copy the Workforce Development fiscal director when the two program teams discuss a discrepancy, so they know before the adjustment request arrives.", R.lf)] },
     { id: "n_third", lane: 5, col: 21, type: "step", label: "Third-level review (about a 2% sample)",
-      who: "LDH SNAP E&T program lead (third-level reviewer)",
-      notes: [it("Samples about 2% of invoices to reconcile totals, approval and payment. LDH confirmed this is the practice.", R.fbd)] },
+      who: "Program lead (third-level reviewer)",
+      notes: [it("Samples about 2% of invoices to reconcile totals, approval and payment. Human Services confirmed this is the practice.", R.fbd)] },
     { id: "n_code", lane: 4, col: 22, type: "step", label: "Checks for questioned costs; one person codes, a second approves",
-      who: "LDH fiscal staff, including the new account manager, with the LDH fiscal lead overseeing",
-      time: "LDH fiscal verification and approval together: about 3 to 4 days (heard in follow-up).",
+      who: "Fiscal staff, with the fiscal lead overseeing",
+      time: "Human Services fiscal verification and approval together: about 3 to 4 days (heard in follow-up).",
       notes: [it("Checks each provider's checklist for questioned costs, then codes the invoice. The person who codes can't be the one who approves.", R.lf)],
       pain: [it("Invoices arrive in bursts, sometimes several months at once, on top of SNAP E&T admin invoices. When that overlaps quarterly reporting (SNAP and Medicaid report at the same time; October is a reporting month), approvals slow down.", R.lf)],
-      plan: [it("Two LDH fiscal staff, including the new account manager, are taking over coding and approval from the LDH fiscal lead.", R.lf),
-             it("LDH management evaluation recommendations (draft): set times for invoices to come in, with about 15 days for LA Works to collect provider invoices including back-and-forth, and possibly a set schedule for supplemental invoices.", R.lp)] },
-    { id: "n_approve", lane: 4, col: 23, type: "system", sys: "LaGov", label: "Approves the Z8 in LaGov, emails confirmation, files the audit record",
-      who: "LDH fiscal",
-      notes: [it("A screenshot of the Z8 approval goes into an email to the LA Works fiscal director.", R.lf)],
-      works: [it("LDH keeps a complete audit file: invoices, checklists, correspondence about any issue, and the payment confirmation.", R.lf)] },
-    { id: "n_end", lane: 3, col: 24, type: "end", label: "LA Works reimbursed; expenditure reconciled",
-      who: "LA Works fiscal",
-      notes: [it("End of this map: the provider has been paid and LA Works has been reimbursed."),
-              it("After LDH emails that the reimbursement has been paid, LA Works fiscal checks that it arrived.", "Heard in follow-up")] }
+      plan: [it("Two fiscal staff are taking over coding and approval from the fiscal lead.", R.lf)] },
+    { id: "n_approve", lane: 4, col: 23, type: "system", sys: "State financial system", label: "Approves the interagency bill in the state financial system, emails confirmation, files the audit record",
+      who: "Fiscal team",
+      notes: [it("A screenshot of the approval goes into an email to the Workforce Development fiscal director.", R.lf)],
+      works: [it("Human Services keeps a complete audit file: invoices, checklists, correspondence about any issue, and the payment confirmation.", R.lf)] },
+    { id: "n_end", lane: 3, col: 24, type: "end", label: "Workforce Development reimbursed; expenditure reconciled",
+      who: "Fiscal team",
+      notes: [it("End of this map: the provider has been paid and Workforce Development has been reimbursed."),
+              it("After Human Services emails that the reimbursement has been paid, the Workforce Development fiscal team checks that it arrived.", "Heard in follow-up")] }
   ];
 
-  // Every LA Works step updates the Monday board before handing off; steps that already describe it are skipped.
+  // Every Workforce Development step updates the tracking board before handing off; steps that already describe it are skipped.
   NODES.forEach(function (n) {
-    if (n.lane >= 1 && n.lane <= 3 && !/Monday/.test(n.sys || "")) {
-      if (n.type !== "decision") n.sys = n.sys ? n.sys + " · Monday" : "Monday";
-      n.notes = (n.notes || []).concat([it("Before moving the invoice to the next person, they update its status on the Monday board.")]);
+    if (n.lane >= 1 && n.lane <= 3 && !/Tracking board/.test(n.sys || "")) {
+      if (n.type !== "decision") n.sys = n.sys ? n.sys + " · Tracking board" : "Tracking board";
+      n.notes = (n.notes || []).concat([it("Before moving the invoice to the next person, they update its status on the tracking board.")]);
     }
   });
 
@@ -530,8 +537,8 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
     ["n_pay", "n_weekly"],
     ["n_pay", "n_paid", { exit: "t", enter: "l" }],
     ["n_pay", "n_confirm", { exit: "t", enter: "l" }],
-    ["n_weekly", "n_folder"], ["n_folder", "n_z8"],
-    ["n_z8", "n_verify", { gap: 16 }],
+    ["n_weekly", "n_folder"], ["n_folder", "n_bill"],
+    ["n_bill", "n_verify", { gap: 16 }],
     ["n_verify", "d_paid"],
     ["d_paid", "n_resolve", { exit: "t", enter: "b", kind: "alt", label: "No", seg: 0 }],
     ["d_paid", "n_progrev", { gap: 18, label: "Yes", seg: 1 }],
@@ -548,8 +555,8 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
 
   var ACROSS = {
     works: [
-      { t: "Several layers of review, three at LA Works and more at LDH, give strong fiscal oversight.", by: R.dir, n: ["n_first", "n_final", "n_progrev"] },
-      { t: "The Monday board is updated at every step, so it shows where every provider's invoice stands, with shared notes.", by: R.fin + "; " + R.fbl, n: ["n_intake", "n_confirm"] },
+      { t: "Several layers of review, three at Workforce Development and more at Human Services, give strong fiscal oversight.", by: R.dir, n: ["n_first", "n_final", "n_progrev"] },
+      { t: "The tracking board is updated at every step, so it shows where every provider's invoice stands, with shared notes.", by: R.fin + "; " + R.fbl, n: ["n_intake", "n_confirm"] },
       { t: "Staff communicate quickly: calls, Teams chats, or walking over to talk an invoice through.", by: R.dir + "; " + R.fin, n: ["n_final", "n_explain"] },
       { t: "Steady provider support: consultant TA, quarterly provider meetings, annual training, best-practice guide.", by: R.dir, n: ["n_fix1"] },
       { t: "One combined correction list per round, organized by form category.", by: R.first + "; " + R.fin, n: ["d_errors"] }
@@ -557,32 +564,32 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
     pain: [
       { lead: true, t: "Monthly invoices are often more than 100 pages long, and every page is reviewed by hand.", by: "Verified by provider interviews", n: ["n_packet", "n_docreview", "n_final"] },
       { lead: true, t: "The entire process is manual, so provider errors are frequent. Providers enter costs by hand with nothing restricting what goes in, and reviewers verify every item by hand. Consultants catch many errors, and the result is repeated back-and-forth to complete and correct packets, including repeat errors.", by: "Heard in follow-up interviews with staff; " + R.con + "; " + R.first + "; " + R.fin, n: ["n_snap", "n_fix1", "n_first", "d_errors"] },
-      { t: "Hand matching and recalculation: the reimbursement report against SNAP Works and receipts, fringe.", by: R.con + "; " + R.first, n: ["n_docreview", "n_first"] },
+      { t: "Hand matching and recalculation: the reimbursement report against the E&T system and receipts, fringe.", by: R.con + "; " + R.first, n: ["n_docreview", "n_first"] },
       { t: "Whole-packet resubmissions that restart review.", by: R.first, n: ["n_fix2"] },
       { t: "Paper-heavy, emailed packets with no portal or financial suite in use.", by: R.con, n: ["n_email", "n_report"] },
-      { t: "LA Works fronts provider payments and can't always pay until LDH reimburses.", by: R.fd, n: ["n_wait"] },
-      { t: "LDH receives invoices in bursts rather than a steady monthly flow.", by: R.lf, n: ["n_code"] }
+      { t: "Workforce Development fronts provider payments and can't always pay until Human Services reimburses.", by: R.fd, n: ["n_wait"] },
+      { t: "Human Services receives invoices in bursts rather than a steady monthly flow.", by: R.lf, n: ["n_code"] }
     ],
     plan: [
-      { t: "SNAP Works financial suite, pending authorization.", n: ["n_snap", "n_report"] },
+      { t: "The E&T system's financial suite, pending authorization.", n: ["n_snap", "n_report"] },
       { t: "Provider portal, built but not yet in use.", n: ["n_email"] },
       { t: "Allowable-expenses guide and fewer reimbursable line items this federal fiscal year.", n: ["n_packet"] },
-      { t: "LDH management evaluation: set invoice timing and a possible schedule for supplemental invoices.", n: ["n_code"] },
-      { t: "New owners for tracking and approval: the LA Works payables unit, and two LDH fiscal staff.", n: ["n_fiscalin", "n_code"] },
-      { t: "Copy the LA Works fiscal director on program discussions about discrepancies.", n: ["n_cover"] }
+      { t: "New owners for tracking and approval: the Workforce Development payables unit, and two Human Services fiscal staff.", n: ["n_fiscalin", "n_code"] },
+      { t: "Copy the Workforce Development fiscal director on program discussions about discrepancies.", n: ["n_cover"] }
     ]
   };
 
   // [step, smaller, larger (null = one estimate for both), estimated by, node]
   var TIMES = [
-    ["SNAP E&T consultant documentation review", "About 1 day", "1 to 2 days", "LA Works SNAP E&T consultants", "n_docreview"],
-    ["First-level review", "3 to 4 hours", "About 1 full day", "LA Works first-level reviewer", "n_first"],
-    ["Final review", "3 to 4 hours", "About 1 day; may stay on a reviewer's desk up to 2 days alongside other work", "LA Works final reviewer", "n_final"],
-    ["Final re-review after a full resubmission", "About another full day (provider size not specified)", null, "LA Works first-level reviewer", "n_fix2"],
+    ["E&T consultant documentation review", "About 1 day", "1 to 2 days", WDS, "n_docreview"],
+    ["First-level review", "3 to 4 hours", "About 1 full day", WDS, "n_first"],
+    ["Final review", "3 to 4 hours", "About 1 day; may stay on a reviewer's desk up to 2 days alongside other work", WDS, "n_final"],
+    ["Final re-review after a full resubmission", "About another full day (provider size not specified)", null, WDS, "n_fix2"],
     ["Final approval to provider payment", "Within 2 to 3 days", null, "Heard in follow-up", "n_wait"],
-    ["LDH SNAP E&T program review", "Up to 5 business days, depending on the volume of the reimbursement packet", null, "LDH", "n_progrev"],
-    ["LDH fiscal verification and approval", "About 3 to 4 days", null, "Heard in follow-up", "n_code"]
+    ["Human Services program review", "Up to 5 business days, depending on the volume of the reimbursement packet", null, HSS, "n_progrev"],
+    ["Human Services fiscal verification and approval", "About 3 to 4 days", null, "Heard in follow-up", "n_code"]
   ];
+  ["works", "pain", "plan"].forEach(function (k) { ACROSS[k].forEach(function (x) { x.by = uniq(x.by); }); });
 
   /* ---------- geometry ---------- */
   var COL_W = 190, NODE_W = 160, PAD_L = 14, PAD_R = 24, STAGE_H = 50, LANE_PAD = 18, ROW_GAP = 28;
@@ -755,7 +762,7 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
     // nodes
     var gN = el("g", null, mapSvg);
     NODES.forEach(function (n) {
-      var g = el("g", { class: "node" + (n.id === selected ? " sel" : ""), tabindex: 0, role: "button", "data-id": n.id, "aria-label": n.label + " (" + LANES[n.lane].title + ")" }, gN);
+      var g = el("g", { class: "node" + (n.id === selected ? " sel" : ""), tabindex: 0, role: "button", "data-id": n.id, "aria-label": n.label + " (" + laneName(LANES[n.lane]) + ")" }, gN);
       var x0 = n.x - n.w / 2, y0 = n.y - n.h / 2, txtColor = C.ink, tagColor = C.blue2;
       if (n.type === "decision") {
         el("path", { class: "shape", d: "M" + n.x + "," + y0 + " L" + (n.x + n.w / 2) + "," + n.y + " L" + n.x + "," + (y0 + n.h) + " L" + x0 + "," + n.y + " Z", fill: C.green20, stroke: C.green, "stroke-width": 1.75 }, g);
@@ -812,13 +819,16 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
       var lane = LANES[i];
       el("rect", { x: 0, y: g.top, width: LANE_W, height: g.h, fill: i % 2 ? C.gray : C.paper }, laneSvg);
       if (i) el("line", { x1: 0, x2: LANE_W, y1: g.top, y2: g.top, stroke: lane.org !== LANES[i - 1].org ? C.blue : C.blue20, "stroke-width": lane.org !== LANES[i - 1].org ? 1.5 : 1 }, laneSvg);
-      el("rect", { x: 0, y: g.top + (i && lane.org !== LANES[i - 1].org ? 1 : 0), width: 7, height: g.h, fill: lane.org === "prov" ? C.yellow : (lane.org === "law" ? C.blue : C.green) }, laneSvg);
+      el("rect", { x: 0, y: g.top + (i && lane.org !== LANES[i - 1].org ? 1 : 0), width: 7, height: g.h, fill: lane.org === "prov" ? C.yellow : (lane.org === "wd" ? C.blue : C.green) }, laneSvg);
+      var al = lane.ag ? wrap(lane.ag, "700 13px " + FONT, LANE_W - 30) : [], aH = al.length ? al.length * 16 + 3 : 0;
       var tl = wrap(lane.title, "700 15px " + FONT, LANE_W - 30), sl = wrap(lane.sub, "400 13.5px " + FONT, LANE_W - 30);
-      var total = tl.length * 18 + 4 + sl.length * 17, ty = g.top + g.h / 2 - total / 2 + 13;
-      var t1 = el("text", { "font-family": FONT, "font-size": 15, "font-weight": 700, fill: C.ink }, laneSvg);
-      tl.forEach(function (l, j) { var s = el("tspan", { x: 20, y: ty + j * 18 }, t1); s.textContent = l; });
+      var total = aH + tl.length * 18 + 4 + sl.length * 17, ty = g.top + g.h / 2 - total / 2 + 13;
+      if (al.length) { var t0 = el("text", { "font-family": FONT, "font-size": 13, "font-weight": 700, fill: C.ink }, laneSvg);
+        al.forEach(function (l, j) { var s = el("tspan", { x: 20, y: ty - 2 + j * 16 }, t0); s.textContent = l; }); }
+      var t1 = el("text", { "font-family": FONT, "font-size": 15, "font-weight": 600, fill: C.ink }, laneSvg);
+      tl.forEach(function (l, j) { var s = el("tspan", { x: 20, y: ty + aH + j * 18 }, t1); s.textContent = l; });
       var t2 = el("text", { "font-family": FONT, "font-size": 13.5, fill: C.grey }, laneSvg);
-      sl.forEach(function (l, j) { var s = el("tspan", { x: 20, y: ty + tl.length * 18 + 4 + j * 17 }, t2); s.textContent = l; });
+      sl.forEach(function (l, j) { var s = el("tspan", { x: 20, y: ty + aH + tl.length * 18 + 4 + j * 17 }, t2); s.textContent = l; });
     });
     el("rect", { x: 0, y: 0, width: LANE_W, height: STAGE_H, fill: C.paper }, laneSvg);
     var hl = el("text", { x: 20, y: 31, "font-family": FONT, "font-size": 13, "font-weight": 600, "letter-spacing": "0.1em", fill: C.grey }, laneSvg); hl.textContent = "STAGE";
@@ -877,6 +887,7 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
   /* ---------- detail panel ---------- */
   var detail = document.getElementById("detail");
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function agb(s) { return esc(s).replace(/(Human Services|Workforce Development)/g, "<b>$1</b>"); }
   function list(title, cls, icon, items) {
     if (!items || !items.length) return "";
     return '<section class="' + cls + '"><h4>' + icon + esc(title) + '</h4><ul class="items">' + items.map(function (x) {
@@ -893,8 +904,8 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
   function renderDetail() {
     var n = byId[selected], s = stageOf(n), idx = ORDER.indexOf(n);
     var kind = { start: "Start", end: "End and payment", milestone: "Payment", decision: "Decision", system: "Step in a system", step: "Step" }[n.type];
-    var facts = '<div><dt>Who</dt><dd>' + esc(n.who || LANES[n.lane].title) + "</dd></div>" +
-      '<div><dt>Lane</dt><dd>' + esc(LANES[n.lane].title) + "</dd></div>" +
+    var facts = '<div><dt>Who</dt><dd>' + agb(n.who || laneName(LANES[n.lane])) + "</dd></div>" +
+      '<div><dt>Lane</dt><dd>' + agb(laneName(LANES[n.lane])) + "</dd></div>" +
       (n.sys ? '<div><dt>System</dt><dd>' + esc(n.sys.replace(/ · /g, ", ")) + "</dd></div>" : "") +
       (n.time ? '<div><dt>Estimated time (as heard)</dt><dd>' + esc(n.time) + "</dd></div>" : "");
     detail.innerHTML =

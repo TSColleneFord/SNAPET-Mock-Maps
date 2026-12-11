@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>SNAP E&amp;T Process Maps</title>
+<title>SNAP E&amp;T Process Maps · Illustrative example</title>
+<meta name="claude:search" content="Landing page for two illustrative SNAP Employment and Training process maps set in a fictional state. It introduces a client journey map and a provider invoicing process map, explains who the two state agencies are, and shows how to read the swimlanes, stages and icons. Clean consulting-report style with map cards.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap">
@@ -53,6 +54,9 @@ p { margin: 0; }
 .meta { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; font-size: .95rem; color: var(--grey); }
 .status { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--ink); border: 1.5px solid var(--ink); padding: 3px 12px; }
 .status::before { content: ""; width: 10px; height: 10px; background: var(--yellow); }
+.banner { justify-self: start; max-width: 68ch; background: var(--purple); color: #FFFFFF; font-weight: 600; font-size: 1.05rem; line-height: 1.4; padding: 10px 18px; }
+.agencies { display: grid; gap: 6px; max-width: 82ch; font-size: 1rem; line-height: 1.45; }
+.agencies .sw { display: inline-block; width: 12px; height: 12px; margin-right: 8px; vertical-align: -1px; }
 
 /* map cards */
 .maps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 24px; border-top: 1.5px solid var(--blue); padding-top: 28px; }
@@ -98,14 +102,18 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
 <body>
 <header class="wrap top">
   <div class="frame" aria-hidden="true"></div>
-  <div class="eyebrow">LDH &amp; Louisiana Works · SNAP E&amp;T Operational Assessment</div>
+  <div class="banner">Illustrative example. Alder is a fictional state. These maps are based on a real engagement; agency, system and place names and some details have been changed.</div>
+  <div class="eyebrow">Alder · SNAP E&amp;T Operational Assessment</div>
   <h1>SNAP E&amp;T Process Maps</h1>
   <div class="meta">
-    <span class="status">Final</span>
-    <span>October 2026</span>
+    <span class="status">Illustrative example</span>
     <span>Prepared by Third Sector Capital Partners</span>
   </div>
-  <p class="lede">Two maps of how SNAP Employment and Training works in Louisiana today: how a participant moves through the program, and how providers are paid for the services they deliver. Both were built from interviews and working sessions with LDH, Louisiana Works, and provider staff, then revised with staff feedback.</p>
+  <p class="lede">Two maps of how SNAP Employment and Training works in Alder today: how a participant moves through the program, and how providers are paid for the services they deliver. Both were built from interviews and working sessions with staff from both agencies and from providers, then revised with staff feedback.</p>
+  <div class="agencies" aria-label="Who runs SNAP E&amp;T in Alder">
+    <div><b>Human Services</b> (Alder Department of Human Services) determines SNAP eligibility and holds the federal E&amp;T funds.</div>
+    <div><b>Workforce Development</b> (Alder Department of Workforce Development) runs E&amp;T day to day and pays providers.</div>
+  </div>
 </header>
 
 <main class="wrap">
@@ -141,9 +149,9 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
         </div>
         <div>
           <span class="lbl">Roles</span>
-          <div class="roles"><span>Participant</span><span>LDH SNAP eligibility</span><span>LA Works E&amp;T</span><span>AJC staff</span><span>Provider</span></div>
+          <div class="roles"><span>Participant</span><span><b>Human Services</b> · SNAP eligibility</span><span><b>Workforce Development</b> · E&amp;T team</span><span>AJC staff</span><span>Provider</span></div>
         </div>
-        <p class="src">Working session: Tuesday, October 6, 2026</p>
+        <p class="src">Built from staff interviews and a working session with both agencies</p>
         <a class="open" href="journey-map.html">Open the Client Journey Map <span aria-hidden="true">→</span></a>
       </div>
     </article>
@@ -155,15 +163,15 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
           <div class="kicker">How providers get paid</div>
           <h2>Provider Invoicing Process Map</h2>
         </div>
-        <p>How a SNAP E&amp;T provider goes from delivering a service to getting paid, and how Louisiana Works is then reimbursed by LDH, including steps that are already changing or planned to change.</p>
+        <p>How a SNAP E&amp;T provider goes from delivering a service to getting paid, and how Workforce Development is then reimbursed by Human Services, including steps that are already changing or planned to change.</p>
         <div class="facts">
           <div><span class="n">6</span><span class="l">roles</span></div>
           <div><span class="n">36</span><span class="l">steps and decisions</span></div>
-          <div><span class="n">3</span><span class="l">levels of review at LA Works</span></div>
+          <div><span class="n">3</span><span class="l">levels of review at Workforce Development</span></div>
         </div>
         <div class="ends">
           <div><b>Starts</b>A provider delivers an allowable service or pays a participant cost up front, and begins an invoice for reimbursement.</div>
-          <div><b>Ends</b>The provider has been paid and Louisiana Works has been reimbursed by LDH, so the expenditure is reconciled.</div>
+          <div><b>Ends</b>The provider has been paid and Workforce Development has been reimbursed by Human Services, so the expenditure is reconciled.</div>
         </div>
         <div>
           <span class="lbl">Six stages</span>
@@ -172,15 +180,15 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
             <li><span class="k">B</span>Consultant review</li>
             <li><span class="k">C</span>Invoice review</li>
             <li><span class="k">D</span>Provider payment</li>
-            <li><span class="k">E</span>Billing to LDH</li>
-            <li><span class="k">F</span>LDH review and reimbursement</li>
+            <li><span class="k">E</span>Billing to Human Services</li>
+            <li><span class="k">F</span>Human Services review and reimbursement</li>
           </ol>
         </div>
         <div>
           <span class="lbl">Roles</span>
-          <div class="roles"><span>Provider</span><span>LA Works SNAP E&amp;T consultants</span><span>LA Works invoice review</span><span>LA Works fiscal</span><span>LDH fiscal</span><span>LDH SNAP E&amp;T program</span></div>
+          <div class="roles"><span>Provider</span><span><b>Workforce Development</b> · E&amp;T consultants</span><span><b>Workforce Development</b> · Invoice review</span><span><b>Workforce Development</b> · Fiscal</span><span><b>Human Services</b> · Fiscal</span><span><b>Human Services</b> · E&amp;T program</span></div>
         </div>
-        <p class="src">Working session: Friday, October 2, 2026 · Validated: Friday, October 30, 2026</p>
+        <p class="src">Built from a working session and follow-up interviews, then validated with both agencies</p>
         <a class="open" href="invoicing-map.html">Open the Provider Invoicing Map <span aria-hidden="true">→</span></a>
       </div>
     </article>
@@ -205,6 +213,6 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
   </section>
 </main>
 
-<footer class="wrap"><span>Third Sector Capital Partners</span><span>Final version</span></footer>
+<footer class="wrap"><span>Third Sector Capital Partners</span><span>Illustrative example</span></footer>
 </body>
 </html>

@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>SNAP E&amp;T Client Journey Map (Final)</title>
+<title>Client Journey Map · Illustrative example</title>
+<meta name="claude:search" content="Interactive client journey map, illustrative example, for a SNAP Employment and Training program in a fictional state. Wide swimlane diagram with lettered stages, three ways in, numbered participant steps, pain points and drop-offs; select a step to read what staff described. Also called a service blueprint or customer journey map.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap">
@@ -209,20 +210,25 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
 .back { justify-self: start; font-size: .92rem; font-weight: 600; color: var(--blue2); text-decoration: none; }
 .back:hover { text-decoration: underline; }
 .back:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.agencies { display: grid; gap: 6px; max-width: 82ch; font-size: 1rem; line-height: 1.45; }
+.agencies .sw { display: inline-block; width: 12px; height: 12px; margin-right: 8px; vertical-align: -1px; }
 </style>
 </head>
 <body>
 <header class="wrap top">
   <div class="frame" aria-hidden="true"></div>
   <a class="back" href="index.html">← All SNAP E&amp;T process maps</a>
-  <div class="banner">Final version based on interviews, the October 6 working session, and team feedback.</div>
-  <div class="eyebrow">LDH &amp; Louisiana Works · SNAP E&amp;T Operational Assessment</div>
+  <div class="banner">Illustrative example. Alder is a fictional state. This map is based on a real engagement; agency, system and place names and some details have been changed.</div>
+  <div class="eyebrow">Alder · SNAP E&amp;T Operational Assessment</div>
   <h1>Client Journey Map</h1>
-  <p class="lede">How a SNAP recipient moves from being found eligible, or being identified by a provider, to starting and finishing SNAP E&amp;T services. The participant is at the center: their steps run along the top lane with a heavier border, and every other role is shown only as far as it shapes what the participant experiences. It reflects interviews, the October 6 working session, and team feedback.</p>
+  <p class="lede">How a SNAP recipient moves from being found eligible, or being identified by a provider, to starting and finishing SNAP E&amp;T services. The participant is at the center: their steps run along the top lane with a heavier border, and every other role is shown only as far as it shapes what the participant experiences. It reflects staff interviews, a working session with both agencies, and staff feedback on the map.</p>
   <div class="meta">
-    <span class="status">Final</span>
-    <span>Working session: Tuesday, October 6, 2026</span>
+    <span class="status">Illustrative example</span>
     <span>Prepared by Third Sector Capital Partners</span>
+  </div>
+  <div class="agencies" aria-label="Who runs SNAP E&amp;T in Alder">
+    <div><b>Human Services</b> (Alder Department of Human Services) determines SNAP eligibility and holds the federal E&amp;T funds.</div>
+    <div><b>Workforce Development</b> (Alder Department of Workforce Development) runs E&amp;T day to day and pays providers.</div>
   </div>
   <div class="scope">
     <div><b>Starts</b>A person is confirmed SNAP-eligible, or a provider identifies someone who may be eligible.</div>
@@ -324,9 +330,8 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
       </table>
     </div>
     <div class="figs">
-      <div class="fig"><div class="num">52,000</div><p>direct referrals last year: people who expressed interest in E&amp;T at the eligibility interview.</p><p class="muted">SNAP E&amp;T manager</p></div>
-      <div class="fig"><div class="num">2–3%</div><p>estimated share of those referrals that reach assessment. A smaller share enroll, and that count isn’t tracked yet.</p><p class="muted">SNAP E&amp;T manager. Staff estimate.</p></div>
-      <div class="fig"><div class="num">60–70%</div><p>rough guess at the share of participants who finish training. The figure wasn’t at hand.</p><p class="muted">SNAP E&amp;T manager, guess</p></div>
+      <div class="fig"><div class="num">2–3%</div><p>estimated share of last year’s direct referrals (tens of thousands of people who expressed interest at the eligibility interview) that reach assessment. A smaller share enroll, and that count isn’t tracked yet.</p><p class="muted">Workforce Development staff estimate</p></div>
+      <div class="fig"><div class="num">60–70%</div><p>rough guess at the share of participants who finish training. The figure wasn’t at hand.</p><p class="muted">Workforce Development staff, rough guess</p></div>
     </div>
   </div>
 </section>
@@ -337,13 +342,13 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
     <ul>
       <li>Provider invoicing and payment</li>
       <li>SNAP eligibility policy and error-rate work</li>
-      <li>Design of the new integrated SNAP and Medicaid eligibility system</li>
+      <li>Eligibility system modernization</li>
       <li>Provider procurement and onboarding</li>
     </ul>
   </div>
 </section>
 
-<footer class="wrap"><span>Third Sector Capital Partners</span><span>Final version</span></footer>
+<footer class="wrap"><span>Third Sector Capital Partners</span><span>Illustrative example</span></footer>
 
 <script>
 (function () {
@@ -352,9 +357,9 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
   /* ---------- content ---------- */
   var LANES = [
     { id: "part", title: "Participant", sub: "What they do and feel, as staff described it", org: "part" },
-    { id: "elig", title: "LDH · SNAP eligibility", sub: "Interviews, authorization, SNAP E&T unit", org: "ldh" },
-    { id: "law",  title: "LA Works · E&T", sub: "Managers and consultants", org: "law" },
-    { id: "ajc",  title: "AJC staff", sub: "Workforce centers", org: "law" },
+    { id: "elig", ag: "Human Services", title: "SNAP eligibility", sub: "Interviews, authorization, SNAP E&T unit", org: "hs" },
+    { id: "wde",  ag: "Workforce Development", title: "E&T team", sub: "Managers and consultants", org: "wd" },
+    { id: "ajc",  ag: "Workforce Development", title: "AJC staff", sub: "Consultants at workforce centers", org: "wd" },
     { id: "prov", title: "Provider", sub: "Includes SNAP community partners", org: "prov" },
     { id: "time", title: "Est. timing", sub: "As staff reported it", org: "time" }
   ];
@@ -367,69 +372,72 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
     { k: "F", name: "Participation and completion", from: 17, to: 20 },
     { k: "G", name: "Finding work and job retention", from: 21, to: 23 }
   ];
-  var R = { dir: "SNAP E&T director", mgr: "SNAP E&T manager", con: "E&T consultant", elig: "LDH eligibility supervisor", ldh: "LDH SNAP staff" };
-  function it(t, by) { return { t: t, by: by }; }
+  var WDS = "Workforce Development staff", HSS = "Human Services staff";
+  var R = { dir: WDS, mgr: WDS, con: WDS, elig: HSS, hs: HSS };
+  function uniq(s) { if (!s) return s; var seen = {}, out = []; String(s).split("; ").forEach(function (p) { if (!seen[p]) { seen[p] = 1; out.push(p); } }); return out.join("; "); }
+  function laneName(l) { return (l.ag ? l.ag + " · " : "") + l.title; }
+  function it(t, by) { return { t: t, by: uniq(by) }; }
   var RQ = R.mgr + "; answers to map questions";
 
   var NODES = [
     /* ===== participant lane ===== */
     { id: "p_d1", lane: 0, col: 0, row: 0, type: "start", doors: [1], label: "Applies for SNAP online, by phone, or on paper, usually thinking about food benefits, not E&T",
       who: "Participant",
-      notes: [it("Applies online through the LDH website (CAFE-SSP), by phone, or on paper.", R.ldh),
+      notes: [it("Applies online through the Human Services benefits portal, by phone, or on paper.", R.hs),
               it("Most people are focused on getting food benefits. Unless they already know about E&T, it first comes up at the eligibility interview.", "Working-session board"),
-              it("SNAP community partners and outreach agencies can help with the application.", R.ldh),
+              it("SNAP community partners and outreach agencies can help with the application.", R.hs),
               it("Community partners can help someone apply, but they don’t screen for E&T. Only SNAP eligibility staff can.", RQ)] },
     { id: "p_d2", lane: 0, col: 1, row: 1, type: "start", doors: [2], label: "Goes to a provider for a specific program, such as CDL, and hears about E&T there",
       who: "Participant", feel: ["😥"],
       notes: [it("People come in for a specific program. The provider or partner introduces SNAP E&T while delivering its existing services: what it is and how it helps.", R.dir + "; working-session board"),
-              it("The person may or may not be on SNAP yet. The provider can check in SNAP Works.", R.mgr + "; working-session board")] },
-    { id: "p_d3", lane: 0, col: 2, row: 2, type: "start", doors: [3], label: "Asks about E&T through the LA Help Line, a local LDH office, the E&T email, or an AJC",
+              it("The person may or may not be on SNAP yet. The provider can check in the E&T system.", R.mgr + "; working-session board")] },
+    { id: "p_d3", lane: 0, col: 2, row: 2, type: "start", doors: [3], label: "Asks about E&T through the benefits help line, a local Human Services office, the E&T email, or an AJC",
       who: "Participant", feel: ["😀 🤔"],
-      notes: [it("Asks about E&T on their own: the LA Help Line, a local LDH office, the LA Works or SNAP E&T email, or by walking into an AJC or partner agency.", R.ldh + "; " + R.dir),
+      notes: [it("Asks about E&T on their own: the benefits help line, a local Human Services office, the Workforce Development E&T email, or by walking into an AJC or partner agency.", R.hs + "; " + R.dir),
               it("These people already want to take part, so the next steps are checking eligibility and connecting them to a provider.", R.dir)],
       works: [it("Staff reported stronger engagement and enrollment among people who reach out on their own and get a warm handoff than among people on direct referral.", R.dir)] },
     { id: "p_interview", lane: 0, col: 3, type: "step", label: "Answers the worker’s questions and sends any proof requested",
       who: "Participant", time: "About 30 to 45 minutes or more. At least 10 days to send proof, accepted through day 30.",
       notes: [it("E&T is discussed during the same interview, as part of the interviewer’s screen flow.", R.elig),
-              it("When verification is needed, a notice confirms a deadline of at least 10 days, and people can still submit through day 30.", R.ldh)],
-      pain: [it("Some people are dealing with other things and don’t take E&T in. They don’t recall it when a provider calls later.", R.ldh + "; " + R.dir)],
+              it("When verification is needed, a notice confirms a deadline of at least 10 days, and people can still submit through day 30.", R.hs)],
+      pain: [it("Some people are dealing with other things and don’t take E&T in. They don’t recall it when a provider calls later.", R.hs + "; " + R.dir)],
       works: [it("There is no extra paperwork at the interview. E&T is part of the same conversation.", R.elig)] },
     { id: "p_pick", lane: 0, col: 4, type: "step", doors: [1, 2, 3], label: "Hears what E&T offers and picks one or two training options in their region; doesn’t yet know which provider",
       who: "Participant", feel: ["😀 Excited it’s free", "🤔 Wary of a catch", "😵‍💫 Too distracted to take it in"],
-      notes: [it("The worker explains E&T and its benefits: it’s free, and it can help with costs like uniforms.", R.ldh),
-              it("Options depend on the person’s region: the online option, available statewide, plus the education programs offered in their parish. Each lists its services, such as HVAC (virtual), CNA, phlebotomy, or electrical.", R.mgr),
+      notes: [it("The worker explains E&T and its benefits: it’s free, and it can help with costs like uniforms.", R.hs),
+              it("Options depend on the person’s region: the online option, available statewide, plus the education programs offered in their county. Each lists its services, such as HVAC (virtual), CNA, phlebotomy, or electrical.", R.mgr),
               it("People must pick at least one option and are encouraged to pick a second.", R.mgr),
               it("Door 2: the provider introduces E&T alongside the program the person came in for, and checks SNAP status.", R.dir + "; " + R.mgr),
-              it("Door 3: an eligibility worker explains E&T and records the 1st and 2nd choices through a change report, or an LA Works or AJC consultant shares the providers in the person’s parish and the person chooses.", R.ldh + "; " + R.dir + "; " + R.con),
+              it("Door 3: an eligibility worker explains E&T and records the 1st and 2nd choices through a change report, or a Workforce Development or AJC consultant shares the providers in the person’s county and the person chooses.", R.hs + "; " + R.dir + "; " + R.con),
               it("They don’t learn which provider they’ll be referred to. Several providers can offer the same service, so referrals are assigned round-robin once the case is authorized.", R.mgr),
-              it("No needs assessment happens here. The script doesn’t ask about barriers, supports such as transportation or child care, or prerequisites such as a clear driver’s license.", R.elig + "; " + R.ldh)],
-      pain: [it("No needs assessment at the interview, so people can pick programs they can’t get to or can’t enter.", R.elig + "; " + R.ldh),
-             it("Mailed notices still show a mix of agency names, so people aren’t sure whom to contact after an interview with LDH.", R.mgr)] },
+              it("No needs assessment happens here. The script doesn’t ask about barriers, supports such as transportation or child care, or prerequisites such as a clear driver’s license.", R.elig + "; " + R.hs)],
+      pain: [it("No needs assessment at the interview, so people can pick programs they can’t get to or can’t enter.", R.elig + "; " + R.hs),
+             it("Mailed notices still show a mix of agency names, so people aren’t sure whom to contact after an interview with Human Services.", R.mgr)] },
     { id: "d_yes", lane: 0, col: 5, type: "decision", label: "Says yes to E&T?",
       who: "Participant",
-      notes: [it("E&T is voluntary in Louisiana. The module records whether the person is interested and which options they pick.", R.ldh),
-              it("If they say yes, the referral waits until the case is authorized.", R.ldh)],
-      pain: [it("Most people are focused on getting food benefits, and E&T is new to many of them.", R.ldh + "; working-session board"),
-             it("Some are overwhelmed or dealing with other things during a 45-minute interview and don’t take E&T in.", R.ldh),
+      notes: [it("E&T is voluntary in Alder. The module records whether the person is interested and which options they pick.", R.hs),
+              it("If they say yes, the referral waits until the case is authorized.", R.hs)],
+      pain: [it("Most people are focused on getting food benefits, and E&T is new to many of them.", R.hs + "; working-session board"),
+             it("Some are overwhelmed or dealing with other things during a 45-minute interview and don’t take E&T in.", R.hs),
              it("Many people don’t show interest in E&T until their case is about to close. They know the work requirement, but often wait until the second or third month, then rush to enroll.", R.dir + "; " + R.mgr)] },
     { id: "x_noref", lane: 0, col: 5, row: 1, type: "exit", label: "Leaves without a referral; some come back later through the help line, an office, or the E&T email",
       who: "Participant",
-      notes: [it("Some people hear about E&T later, or know someone who went through it, and come back asking about it.", R.ldh),
+      notes: [it("Some people hear about E&T later, or know someone who went through it, and come back asking about it.", R.hs),
               it("Many ABAWDs come back in the second or third month, when their case is about to close.", R.dir),
               it("If the person says no at the SNAP interview, the “No” is recorded in the case, the eligibility worker usually adds it to the case notes, and no referral is made to SNAP E&T.", RQ),
-              it("If the person says no in a reverse-referral screening, the “No” is recorded in LIGHT and SNAP Works sends the provider an “Unsuccessfully Screened” informational task.", RQ)],
+              it("If the person says no in a reverse-referral screening, the “No” is recorded in the eligibility system and the E&T system sends the provider an “Unsuccessfully Screened” informational task.", RQ)],
       pain: [it("Some people don’t express interest in E&T until they’re about to lose benefits.", "Feedback on the map")] },
     { id: "p_wait", time: "About a week for the case to be authorized, then up to 10 days for the provider’s call.", lane: 0, col: 6, type: "step", label: "Hears nothing while the referral is processed",
       who: "Participant", feel: ["😕 Left waiting with no contact for 2+ weeks"],
       notes: [it("Authorization can take about a week after the interview. The provider then has 10 days to make first contact.", R.mgr),
-              it("When verification is in at the interview, the case can be authorized the same day and a provider can call that week.", R.ldh),
+              it("When verification is in at the interview, the case can be authorized the same day and a provider can call that week.", R.hs),
               it("When a screening is requested (Doors 2 and 3), the provider is usually already in touch with the person while it’s pending.", RQ)],
       pain: [it("Two weeks or more can pass between the interview and the first call. People may have stopped thinking about E&T by then.", R.mgr)] },
     { id: "p_call", lane: 0, col: 8, type: "step", label: "Gets a call from the provider",
       who: "Participant", feel: ["😕 Confused about why they’re being called", "😥 Worried about losing their benefits"],
-      notes: [it("The provider calls to follow up on the referral, within 10 days of receiving it. They explain that the person told LDH they were interested in E&T and check whether the person still wants to take part.", R.dir + "; " + R.mgr),
+      notes: [it("The provider calls to follow up on the referral, within 10 days of receiving it. They explain that the person told Human Services they were interested in E&T and check whether the person still wants to take part.", R.dir + "; " + R.mgr),
               it("Providers must try at least twice, once by phone, and log each attempt. Some also email or text.", R.dir + "; " + R.mgr)],
-      pain: [it("Many don’t remember telling LDH they were interested in E&T, or never linked the interview to the call.", R.dir),
+      pain: [it("Many don’t remember telling Human Services they were interested in E&T, or never linked the interview to the call.", R.dir),
              it("Confused about why the provider is calling.", R.dir + "; " + R.elig + "; " + R.con),
              it("Worried their SNAP benefits are at risk if they don’t take part.", R.dir)] },
     { id: "x_noreach", lane: 0, col: 7, row: 1, type: "exit", label: "Doesn’t answer, or the number no longer works",
@@ -437,8 +445,8 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
       pain: [it("Many people don’t answer calls from unknown numbers, or their phone line has been disconnected.", "Feedback on the map")] },
     { id: "d_still", lane: 0, col: 9, type: "decision", label: "Still interested when the provider calls?",
       who: "Participant",
-      notes: [it("If not, the provider delinks the referral and SNAP Works sends it to the person’s second choice. If that provider is declined too, a re-referral task goes to the SNAP E&T unit.", R.dir),
-              it("Last year about 52,000 direct referrals expressed interest at the interview. An estimated 2 to 3% reached assessment.", R.mgr)],
+      notes: [it("If not, the provider delinks the referral and the E&T system sends it to the person’s second choice. If that provider is declined too, a re-referral task goes to the SNAP E&T unit.", R.dir),
+              it("Last year, tens of thousands of people expressed interest at the interview and became direct referrals. An estimated 2 to 3% reached assessment.", R.mgr)],
       pain: [it("Doesn’t connect the call to the interview, so doesn’t know why the provider is calling.", R.dir + "; " + R.elig + "; " + R.con),
              it("Worries their SNAP benefits are at risk if they don’t take part.", R.dir),
              it("Said yes only to get through the interview.", R.mgr),
@@ -450,20 +458,20 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
       notes: [it("Usually comes after orientation. The provider uses the assessment to identify barriers and needs.", R.con),
               it("This is the first time anyone asks about the person’s barriers and needs. The eligibility interview doesn’t.", R.con + "; " + R.mgr),
               it("Sometimes this is where people learn that the supports they need aren’t available, or that the program isn’t a fit.", R.mgr + "; " + R.dir + "; updated in feedback on the map"),
-              it("For programs at a physical site, transportation often decides it. Rural parishes have few sites and little rideshare.", R.mgr)],
+              it("For programs at a physical site, transportation often decides it. Rural counties have few sites and little rideshare.", R.mgr)],
       pain: [it("If the person moves to a second provider, they may repeat the assessment, because the second provider can’t see the first provider’s.", R.mgr)] },
     { id: "d_fit", lane: 0, col: 13, type: "decision", label: "Good fit for the program?",
       who: "Participant",
       notes: [it("Providers give detailed information about the program up front so they can tell whether the person is a good fit. Sometimes they learn during the assessment that the person isn’t a fit.", R.mgr + "; feedback on the map"),
               it("If not, the provider records a provider determination and delinks the referral, which goes to the person’s second choice. Some providers help with a prerequisite, such as a license, or steer the person to another program.", R.dir + "; " + R.mgr)],
       pain: [it("Doesn’t meet a prerequisite, such as a clear driver’s license for CDL. In one example, only about 50 of 100 people interested in CDL had a license.", R.mgr + "; " + R.dir),
-             it("Can’t get to a physical site. Rural parishes have few sites and little rideshare.", R.mgr),
+             it("Can’t get to a physical site. Rural counties have few sites and little rideshare.", R.mgr),
              it("Needs help E&T can’t cover, such as paying fines to clear a license.", R.mgr)] },
     { id: "p_orient", lane: 0, col: 11, type: "step", label: "Learns the program’s requirements, what’s expected, and what success looks like",
       who: "Participant",
       notes: [it("Providers usually hold orientation first, before the needs assessment.", R.con),
               it("Most providers hold an orientation. They go over the program, the expectations, and what the person needs to do to be successful.", R.con),
-              it("Orientation covers what the provider offers directly, such as education, work experience, and job retention, and the supportive services it tracks in SNAP Works.", "Working-session board"),
+              it("Orientation covers what the provider offers directly, such as education, work experience, and job retention, and the supportive services it tracks in the E&T system.", "Working-session board"),
               it("Orientation format depends on the provider.", R.mgr)] },
     { id: "d_commit", lane: 0, col: 12, type: "decision", label: "Commits after orientation?",
       who: "Participant",
@@ -481,8 +489,8 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
       who: "Participant",
       notes: [it("Providers offer supportive services after the assessment and before enrollment.", R.mgr + "; feedback on the map"),
               it("Providers must offer all the supportive services they have. People aren’t expected to ask.", R.mgr),
-              it("Transportation help varies by provider: bus passes around New Orleans, gas and buses in Southwest Louisiana, a gas-station arrangement near Baton Rouge, and rideshare. Car repairs aren’t covered.", R.mgr)],
-      pain: [it("In rural parishes physical access is limited and rideshare is hard to find. Virtual providers get the largest share of enrollment because they are easy to reach.", R.mgr)] },
+              it("Transportation help varies by provider: bus passes in the largest metro area, gas and buses in rural regions, a gas-station arrangement in another metro area, and rideshare. Car repairs aren’t covered.", R.mgr)],
+      pain: [it("In rural counties physical access is limited and rideshare is hard to find. Virtual providers get the largest share of enrollment because they are easy to reach.", R.mgr)] },
     { id: "p_attend", lane: 0, col: 17, type: "step", label: "Goes to the training regularly",
       who: "Participant",
       notes: [it("To regain lost benefits, people must participate for 30 days.", R.mgr)] },
@@ -494,7 +502,7 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
              it("Loses SNAP eligibility or is no longer an ABAWD. More people than usual left for this reason last year.", R.mgr)] },
     { id: "x_stop", lane: 0, col: 18, row: 1, type: "exit", label: "Stops going to the training",
       who: "Participant",
-      notes: [it("LA Works encourages providers to keep contacting someone for a full calendar month before closing them out, in case benefits or issues at home are the cause.", R.mgr)] },
+      notes: [it("Workforce Development encourages providers to keep contacting someone for a full calendar month before closing them out, in case benefits or issues at home are the cause.", R.mgr)] },
     { id: "p_end", lane: 0, col: 19, type: "step", label: "Finishes the program they chose",
       who: "Participant",
       notes: [it("A rough guess is that 60 to 70% finish training. The manager didn’t have the figure offhand.", R.mgr)] },
@@ -512,65 +520,65 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
     { id: "p_close", lane: 0, col: 23, type: "end", label: "If the job ends, may come back to the provider for help",
       who: "Participant",
       notes: [it("Providers often learn someone found work only when that person loses the job and calls back for help.", R.mgr)] },
-    { id: "e_online", lane: 1, col: 0, row: 0, type: "system", sys: "CAFE-SSP", doors: [1], label: "Online applications go round-robin to an eligibility worker, who schedules the interview",
-      who: "LDH eligibility worker",
-      notes: [it("Online applications go round-robin to a worker, who registers the application, schedules and holds the interview, requests verification, and determines eligibility.", R.ldh)] },
+    { id: "e_online", lane: 1, col: 0, row: 0, type: "system", sys: "Benefits portal", doors: [1], label: "Online applications go round-robin to an eligibility worker, who schedules the interview",
+      who: "Eligibility worker",
+      notes: [it("Online applications go round-robin to a worker, who registers the application, schedules and holds the interview, requests verification, and determines eligibility.", R.hs)] },
     { id: "e_change", lane: 1, col: 2, row: 1, type: "step", doors: [3], label: "Help-line call or office visit: the worker adds E&T screening through a change report",
-      who: "LDH eligibility worker",
-      notes: [it("A caller to the help line, or someone at a local office, can ask about E&T. The worker gets a notice and adds E&T screening to the case through a change report.", R.ldh),
-              it("The sequence staff described: change report, then E&T screening, then authorization, then the referral goes to SNAP Works.", "Staff, October 6 session")] },
+      who: "Eligibility worker",
+      notes: [it("A caller to the help line, or someone at a local office, can ask about E&T. The worker gets a notice and adds E&T screening to the case through a change report.", R.hs),
+              it("The sequence staff described: change report, then E&T screening, then authorization, then the referral goes to the E&T system.", "Working session")] },
     { id: "e_rights", lane: 1, col: 3, type: "step", label: "Reads rights and responsibilities, including ABAWD and work registration",
-      who: "LDH eligibility worker",
-      works: [it("ABAWD rules are repeated: when rights and responsibilities are read, on the interview screen, in work-requirement notices, and by providers. Staff say people know the rule.", R.ldh + "; " + R.elig + "; " + R.dir)] },
-    { id: "e_script", lane: 1, col: 4, type: "system", sys: "LIGHT", label: "E&T script and module explain E&T and record interest and choices",
-      who: "LDH eligibility worker",
-      notes: [it("Louisiana’s program is voluntary. The worker explains E&T and the module records whether the person is interested and which options they pick.", R.ldh),
+      who: "Eligibility worker",
+      works: [it("ABAWD rules are repeated: when rights and responsibilities are read, on the interview screen, in work-requirement notices, and by providers. Staff say people know the rule.", R.hs + "; " + R.elig + "; " + R.dir)] },
+    { id: "e_script", lane: 1, col: 4, type: "system", sys: "Eligibility system", label: "E&T script and module explain E&T and record interest and choices",
+      who: "Eligibility worker",
+      notes: [it("Alder’s program is voluntary. The worker explains E&T and the module records whether the person is interested and which options they pick.", R.hs),
               it("Only SNAP eligibility staff can screen for E&T: at the SNAP interview, at redetermination, or in a reverse-referral screening.", RQ),
               it("The worker can select the model and service the person picks, but not a specific provider.", RQ)],
-      works: [it("E&T is built into the interview flow, so workers have a script and a module to check off interests, with no extra paperwork.", R.elig + "; " + R.ldh)],
-      pain: [it("The script doesn’t ask about prerequisites, such as a clear driver’s license for CDL. People can pick programs they can’t enter and bounce to re-referral.", R.elig + "; " + R.ldh + "; " + R.mgr),
-             it("System fixes are slow. A change requested in 2024 is still pending.", R.mgr)],
-      plan: [it("Near term: train workers to ask screening questions, and add a prerequisite column to the provider and service list for quick reference. Later: build it into provider selection, possibly for the next fiscal year. Building it into the system would be about a $250,000 change.", R.ldh + "; " + R.mgr)] },
-    { id: "e_rrscreen", lane: 1, col: 5, row: 1, type: "step", doors: [2, 3], label: "Screens the person for E&T after a screening request in SNAP Works",
-      who: "LDH eligibility staff",
-      notes: [it("A provider or LA Works consultant requests this screening in SNAP Works when the person has no completed E&T referral.", RQ),
-              it("If the person says yes, SNAP Works sends the referral straight to the provider as a “Referral Actionable task.”", RQ),
-              it("If the person says no, the “No” is recorded in LIGHT and SNAP Works sends the provider an “Unsuccessfully Screened” informational task.", RQ)],
+      works: [it("E&T is built into the interview flow, so workers have a script and a module to check off interests, with no extra paperwork.", R.elig + "; " + R.hs)],
+      pain: [it("The script doesn’t ask about prerequisites, such as a clear driver’s license for CDL. People can pick programs they can’t enter and bounce to re-referral.", R.elig + "; " + R.hs + "; " + R.mgr),
+             it("System fixes are slow. A change requested more than a year ago is still pending.", R.mgr)],
+      plan: [it("Near term: train workers to ask screening questions, and add a prerequisite column to the provider and service list for quick reference. Later: build it into provider selection, possibly for the next fiscal year. Building it into the system would be a six-figure change.", R.hs + "; " + R.mgr)] },
+    { id: "e_rrscreen", lane: 1, col: 5, row: 1, type: "step", doors: [2, 3], label: "Screens the person for E&T after a screening request in the E&T system",
+      who: "Eligibility staff",
+      notes: [it("A provider or Workforce Development consultant requests this screening in the E&T system when the person has no completed E&T referral.", RQ),
+              it("If the person says yes, the E&T system sends the referral straight to the provider as a “Referral Actionable task.”", RQ),
+              it("If the person says no, the “No” is recorded in the eligibility system and the E&T system sends the provider an “Unsuccessfully Screened” informational task.", RQ)],
       pain: [it("Case managers are often unresponsive or slow to respond while providers work through enrollment, confirm eligibility, and complete the needed paperwork.", "Provider interviews")] },
-    { id: "e_auth", lane: 1, col: 6, type: "system", sys: "SNAP Works", label: "Authorizes the case; the E&T referral goes to SNAP Works",
-      who: "LDH eligibility worker", time: "Same day as the interview when verification is in; often about a week.",
-      notes: [it("“Authorized” means the SNAP case is complete and eligible. The E&T referral is submitted to SNAP Works at authorization.", R.dir + "; " + R.ldh),
-              it("LDH and LA Works meet regularly and communicate constantly about referrals.", R.elig + "; " + R.con)] },
+    { id: "e_auth", lane: 1, col: 6, type: "system", sys: "E&T system", label: "Authorizes the case; the E&T referral goes to the E&T system",
+      who: "Eligibility worker", time: "Same day as the interview when verification is in; often about a week.",
+      notes: [it("“Authorized” means the SNAP case is complete and eligible. The E&T referral is submitted to the E&T system at authorization.", R.dir + "; " + R.hs),
+              it("Human Services and Workforce Development meet regularly and communicate constantly about referrals.", R.elig + "; " + R.con)] },
     { id: "e_unit", lane: 1, col: 10, type: "step", label: "SNAP E&T unit gets a re-referral task and calls to check interest",
-      who: "LDH SNAP E&T unit",
+      who: "SNAP E&T unit",
       notes: [it("The unit gets a re-referral task when both of the person’s provider choices decline.", R.dir)],
-      works: [it("The state built this unit to catch people who fall through the cracks.", R.elig)] },
+      works: [it("Human Services built this unit to catch people who fall through the cracks.", R.elig)] },
     { id: "e_abawd", lane: 1, col: 17, type: "step", label: "Alerts the caseworker when an ABAWD logs under 80 hours in a month",
-      who: "LDH caseworker",
+      who: "SNAP caseworker",
       notes: [it("Providers report ABAWD status and tell people when the program’s hours (about 20 a week) fall short, so they can add other activities.", R.dir)],
       plan: [it("New this fiscal year: an automatic task goes to the caseworker when an ABAWD in E&T hasn’t logged 80 hours in the previous month.", R.mgr)] },
-    { id: "e_update", lane: 1, col: 18, type: "system", sys: "LIGHT", label: "Updates the case when eligibility changes; the outcome isn’t shared back",
-      who: "LDH caseworker",
-      pain: [it("SNAP Works reports stopped participation to LIGHT, but LA Works can’t see whether benefits were lost. LDH would need a data pull, and LA Works can’t tell whether the person is in another activity or has an exemption.", R.dir + "; " + R.ldh),
+    { id: "e_update", lane: 1, col: 18, type: "system", sys: "Eligibility system", label: "Updates the case when eligibility changes; the outcome isn’t shared back",
+      who: "SNAP caseworker",
+      pain: [it("The E&T system reports stopped participation to the eligibility system, but Workforce Development can’t see whether benefits were lost. Human Services would need a data pull, and Workforce Development can’t tell whether the person is in another activity or has an exemption.", R.dir + "; " + R.hs),
              it("Counts of ABAWD participants cut off for missing hours aren’t available.", R.mgr),
-             it("SNAP case managers and SNAP E&T case managers don’t talk to one another. Providers expressed a greater need for coordination across case managers.", "Provider interviews")] },
+             it("SNAP caseworkers and E&T case managers don’t talk to one another. Providers expressed a greater need for coordination across case managers.", "Provider interviews")] },
     { id: "l_email", lane: 2, col: 2, type: "step", doors: [3], label: "Two consultants answer E&T emails and hand people to a provider",
       who: "E&T consultants (two dedicated to the inbox)",
-      notes: [it("They ask which parish the person lives in and what they’re interested in, send provider names, locations, and services, then make a warm handoff to the provider the person chooses.", R.dir),
-              it("Staff reach out to LDH to confirm the person is eligible.", "Working-session board"),
-              it("Before the handoff, the LA Works consultant checks SNAP Works for a completed E&T referral. If there is one, the provider can start right away. If there isn’t, the consultant creates a screening request in SNAP Works and assigns it to the provider.", RQ),
-              it("While the screening is pending, the provider usually contacts the person to get started. SNAP eligibility staff complete the screening, and SNAP Works then sends the referral straight to the provider as a “Referral Actionable task.” The provider then moves on to SNAP E&T enrollment.", RQ)],
+      notes: [it("They ask which county the person lives in and what they’re interested in, send provider names, locations, and services, then make a warm handoff to the provider the person chooses.", R.dir),
+              it("Staff reach out to Human Services to confirm the person is eligible.", "Working-session board"),
+              it("Before the handoff, the Workforce Development consultant checks the E&T system for a completed E&T referral. If there is one, the provider can start right away. If there isn’t, the consultant creates a screening request in the E&T system and assigns it to the provider.", RQ),
+              it("While the screening is pending, the provider usually contacts the person to get started. SNAP eligibility staff complete the screening, and the E&T system then sends the referral straight to the provider as a “Referral Actionable task.” The provider then moves on to SNAP E&T enrollment.", RQ)],
       works: [it("Staff reported stronger engagement and enrollment among people who reach out this way than among people on direct referral.", R.dir)] },
     { id: "l_watch", lane: 2, col: 4, type: "step", doors: [2], label: "Checks the case and makes sure the referral goes to the provider who sent the heads-up",
-      who: "LA Works E&T staff",
-      notes: [it("When a provider says someone who isn’t on SNAP may want E&T, LA Works watches the application after the person submits it.", R.mgr),
-              it("The LA Works consultant checks the case periodically. If and when the case is authorized, the consultant makes sure the referral is assigned to the provider who sent the heads-up.", RQ),
+      who: "E&T staff",
+      notes: [it("When a provider says someone who isn’t on SNAP may want E&T, Workforce Development watches the application after the person submits it.", R.mgr),
+              it("The Workforce Development consultant checks the case periodically. If and when the case is authorized, the consultant makes sure the referral is assigned to the provider who sent the heads-up.", RQ),
               it("Without that step, the referral may not go back to the same provider. The eligibility worker can select the model and service, but not a specific provider.", RQ)] },
     { id: "l_cap", lane: 2, col: 7, type: "step", label: "Sets provider capacity each year and can pause a backlogged provider",
-      who: "SNAP E&T manager",
+      who: "E&T manager",
       notes: [it("Providers say how many people they can serve before the fiscal year. It goes in the state plan.", R.mgr),
               it("Round-robin spreads referrals across providers, unless only one provider offers that training.", R.mgr)],
-      works: [it("If a provider builds up a backlog of direct referrals, LA Works can pause new ones in SNAP Works so they don’t stack up.", R.mgr)] },
+      works: [it("If a provider builds up a backlog of direct referrals, Workforce Development can pause new ones in the E&T system so they don’t stack up.", R.mgr)] },
     { id: "l_consult", lane: 2, col: 16, type: "step", label: "Consultants meet providers biweekly or monthly and give technical help",
       who: "E&T consultants",
       notes: [it("Each consultant meets with their providers individually on a regular schedule.", R.mgr + "; " + R.con)] },
@@ -580,34 +588,34 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
       works: [it("The monthly report gives consultants a check on participation and flags people who have gone quiet.", R.dir + "; " + R.mgr)] },
     { id: "a_walk", lane: 3, col: 2, type: "step", doors: [3], label: "AJC-based consultant explains E&T, checks eligibility, contacts a provider",
       who: "E&T consultant stationed in an AJC",
-      notes: [it("When a walk-in asks about SNAP E&T, the consultant explains the program, finds out their interests, checks eligibility, and contacts the provider or consultant to check fit and availability. She is often the first person they speak to before they reach a provider.", R.con + "; " + R.dir),
-              it("AJC staff reach out to LDH to confirm the person is eligible.", "Working-session board"),
-              it("Before the handoff, the AJC-based E&T consultant checks SNAP Works for a completed E&T referral. If there is one, the provider can start right away. If there isn’t, the consultant creates a screening request in SNAP Works and assigns it to the provider.", RQ),
-              it("While the screening is pending, the provider usually contacts the person to get started. SNAP eligibility staff complete the screening, and SNAP Works then sends the referral straight to the provider as a “Referral Actionable task.” The provider then moves on to SNAP E&T enrollment.", RQ)],
-      plan: [it("Integrated case management is envisioned but not in place for SNAP E&T. The vision: one person who knows SNAP E&T and WIOA, asks first whether the person receives SNAP, and hands off warmly so people tell their story once. SNAP eligibility stays with eligibility workers.", R.ldh + "; " + R.dir),
+      notes: [it("When a walk-in asks about SNAP E&T, the consultant explains the program, finds out their interests, checks eligibility, and contacts the provider or consultant to check fit and availability. The consultant is often the first person people speak to before they reach a provider.", R.con + "; " + R.dir),
+              it("AJC staff reach out to Human Services to confirm the person is eligible.", "Working-session board"),
+              it("Before the handoff, the AJC-based E&T consultant checks the E&T system for a completed E&T referral. If there is one, the provider can start right away. If there isn’t, the consultant creates a screening request in the E&T system and assigns it to the provider.", RQ),
+              it("While the screening is pending, the provider usually contacts the person to get started. SNAP eligibility staff complete the screening, and the E&T system then sends the referral straight to the provider as a “Referral Actionable task.” The provider then moves on to SNAP E&T enrollment.", RQ)],
+      plan: [it("Integrated case management is envisioned but not in place for SNAP E&T. The vision: one person who knows SNAP E&T and WIOA, asks first whether the person receives SNAP, and hands off warmly so people tell their story once. SNAP eligibility stays with eligibility workers.", R.hs + "; " + R.dir),
              it("The AJC vision: fewer handoffs, one point of contact across funding streams, back-end cross-agency referral through co-location, and less application material, so people don’t retell their story.", "Working-session board")] },
-    { id: "v_walkin", lane: 4, col: 1, type: "step", sys: "SNAP Works", doors: [2], label: "Introduces E&T and checks SNAP status in SNAP Works",
+    { id: "v_walkin", lane: 4, col: 1, type: "step", sys: "E&T system", doors: [2], label: "Introduces E&T and checks SNAP status in the E&T system",
       who: "Provider staff",
       notes: [it("People come in for a specific program. The provider introduces SNAP E&T, then enters the person’s information to see whether they receive SNAP. Contracted providers can see this.", R.dir + "; " + R.mgr)],
-      works: [it("Providers have access to SNAP Works, so they can check right away whether the person is already enrolled in SNAP.", R.mgr + "; feedback on the map")],
+      works: [it("Providers have access to the E&T system, so they can check right away whether the person is already enrolled in SNAP.", R.mgr + "; feedback on the map")],
       pain: [it("Someone eager to start now has to wait until their SNAP is approved before they can be referred.", "Feedback on the map")] },
     { id: "d_snap", lane: 4, col: 2, type: "decision", doors: [2], label: "Receives SNAP?",
       who: "Provider staff" },
-    { id: "v_rryes", lane: 4, col: 3, row: 0, type: "step", sys: "SNAP Works", doors: [2], label: "Checks SNAP Works for a completed referral; if there isn’t one, requests a reverse-referral screening",
+    { id: "v_rryes", lane: 4, col: 3, row: 0, type: "step", sys: "E&T system", doors: [2], label: "Checks the E&T system for a completed referral; if there isn’t one, requests a reverse-referral screening",
       who: "Provider staff",
-      notes: [it("If the person already gets SNAP, the provider checks SNAP Works for a completed E&T referral. If there is one, the provider can start right away. If there isn’t, the provider creates a screening request in SNAP Works, called a reverse referral.", RQ),
+      notes: [it("If the person already gets SNAP, the provider checks the E&T system for a completed E&T referral. If there is one, the provider can start right away. If there isn’t, the provider creates a screening request in the E&T system, called a reverse referral.", RQ),
               it("While the screening is pending, the provider shares information about its program and gauges the person’s interest.", RQ),
-              it("SNAP eligibility staff complete the screening. SNAP Works then sends the referral straight to the provider as a “Referral Actionable task,” and the provider moves on to SNAP E&T enrollment.", RQ)],
+              it("SNAP eligibility staff complete the screening. The E&T system then sends the referral straight to the provider as a “Referral Actionable task,” and the provider moves on to SNAP E&T enrollment.", RQ)],
       pain: [it("By the time eligibility is confirmed and SNAP E&T funds can be used, participants are often close to finishing their program. That leaves little or no time to use SNAP E&T wraparound supports, such as help with rent or child care, while they are still enrolled.", "Provider interviews")] },
-    { id: "v_rrno", lane: 4, col: 3, row: 1, type: "step", doors: [2], label: "Shares how to apply and tips off LA Works",
+    { id: "v_rrno", lane: 4, col: 3, row: 1, type: "step", doors: [2], label: "Shares how to apply and tips off Workforce Development",
       who: "Provider staff",
-      notes: [it("Providers point the person to the LDH website, which has videos on how to apply. Some partner with SNAP community partners who can help the person apply.", R.dir),
-              it("They also let LA Works know, informally, that the person may be eligible and wants E&T. There’s no SNAP Works task or form for this heads-up.", R.mgr + "; feedback on the map"),
-              it("The provider tells the LA Works consultant about the pending application, verbally or by email.", RQ)] },
-    { id: "v_task", lane: 4, col: 6, type: "system", sys: "SNAP Works", label: "Sees the referral task on the SNAP Works dashboard",
+      notes: [it("Providers point the person to the Human Services website, which has videos on how to apply. Some partner with SNAP community partners who can help the person apply.", R.dir),
+              it("They also let Workforce Development know, informally, that the person may be eligible and wants E&T. There’s no E&T system task or form for this heads-up.", R.mgr + "; feedback on the map"),
+              it("The provider tells the Workforce Development consultant about the pending application, verbally or by email.", RQ)] },
+    { id: "v_task", lane: 4, col: 6, type: "system", sys: "E&T system", label: "Sees the referral task on the E&T system dashboard",
       who: "Provider staff",
       notes: [it("Each morning, providers see the direct referrals from cases certified the day before, assigned round-robin among providers who offer the service the person picked.", R.mgr),
-              it("When a provider or LA Works consultant requested a screening, the completed referral comes straight to that provider as a “Referral Actionable task.”", RQ)],
+              it("When a provider or Workforce Development consultant requested a screening, the completed referral comes straight to that provider as a “Referral Actionable task.”", RQ)],
       pain: [it("Providers often see the same potential participants come through repeatedly.", "Provider interviews"),
              it("A referral shows little beyond a checked interest box in the system. There are no case notes on how interested the person is or what exactly they want. Providers named additional screening and better case notes as areas for improvement.", "Provider interviews")] },
     { id: "v_call", lane: 4, col: 7, type: "step", label: "Calls within 10 days: 2+ tries, 1 by phone; logs each referral",
@@ -615,22 +623,22 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
       notes: [it("Providers must try at least twice, once by phone, and keep a log with the contact date, status, ABAWD status, and follow-up.", R.dir),
               it("How they reach out varies: some call and email, some email then call, and some also text.", R.mgr + "; working-session board")],
       pain: [it("Add the wait between interview and authorization and the gap before the first call can reach two weeks or more.", R.mgr)] },
-    { id: "v_delink", lane: 4, col: 9, row: 1, type: "step", sys: "SNAP Works", label: "Delinks the referral; SNAP Works sends it to the 2nd choice",
+    { id: "v_delink", lane: 4, col: 9, row: 1, type: "step", sys: "E&T system", label: "Delinks the referral; the E&T system sends it to the 2nd choice",
       who: "Provider staff",
       notes: [it("A provider delinks when the person declines or isn’t a fit. If the second provider also declines, a re-referral task goes to the SNAP E&T unit.", R.dir)] },
-    { id: "v_orient", lane: 4, col: 11, type: "system", sys: "SNAP Works", label: "Holds orientation: goes over the program and expectations",
+    { id: "v_orient", lane: 4, col: 11, type: "system", sys: "E&T system", label: "Holds orientation: goes over the program and expectations",
       who: "Provider staff",
       notes: [it("Providers usually hold orientation first, going over the program and expectations, then do the assessment to identify barriers and needs.", R.con),
-              it("The SNAP Works workflow is chronological: providers have to complete orientation, assessment, employment plan, component enrollment, and component tracking in that order. They can’t skip ahead.", R.mgr)] },
+              it("The E&T system workflow is chronological: providers have to complete orientation, assessment, employment plan, component enrollment, and component tracking in that order. They can’t skip ahead.", R.mgr)] },
     { id: "v_fitinfo", lane: 4, col: 12, type: "step", label: "Gives detailed information about the program to see whether the person is a good fit",
       who: "Provider staff",
       notes: [it("Providers are expected to give detailed information about the program so they can tell whether the person is a good fit.", R.mgr + "; feedback on the map"),
               it("Sometimes providers learn only during the assessment that the person isn’t a good fit.", R.mgr + "; feedback on the map")] },
-    { id: "v_assess", lane: 4, col: 14, type: "system", sys: "SNAP Works", label: "Records barriers, needs, and a skills baseline; identifies supportive services to offer",
+    { id: "v_assess", lane: 4, col: 14, type: "system", sys: "E&T system", label: "Records barriers, needs, and a skills baseline; identifies supportive services to offer",
       who: "Provider staff",
-      notes: [it("The assessment is done in SNAP Works, tab by tab. Skills set a baseline that providers update as the person finishes components.", R.mgr),
+      notes: [it("The assessment is done in the E&T system, tab by tab. Skills set a baseline that providers update as the person finishes components.", R.mgr),
               it("At the assessment, providers identify barriers and needs, then must offer all the supportive services they have. People aren’t expected to ask.", R.mgr)],
-      pain: [it("A second provider can’t see the first provider’s assessment. LA Works can see both under one participant.", R.mgr)] },
+      pain: [it("A second provider can’t see the first provider’s assessment. Workforce Development can see both under one participant.", R.mgr)] },
     { id: "v_reach", lane: 4, col: 8, type: "decision", label: "Reaches the person?",
       who: "Provider staff",
       notes: [it("Providers must try at least twice, once by phone, and keep a log with the contact date, status, ABAWD status, and follow-up.", R.dir),
@@ -639,28 +647,28 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
       who: "Provider staff",
       notes: [it("Example: of 100 people interested in CDL, only about 50 have a driver’s license, so the rest can’t move forward. The provider records a provider determination.", R.mgr + "; " + R.dir),
               it("Some providers help people get a license, but E&T can’t pay fines. Others steer people to a different program.", R.mgr)] },
-    { id: "v_enroll", lane: 4, col: 16, type: "step", sys: "SNAP Works", label: "Sets the employment plan, then enrolls the person in education or work experience",
+    { id: "v_enroll", lane: 4, col: 16, type: "step", sys: "E&T system", label: "Sets the employment plan, then enrolls the person in education or work experience",
       who: "Provider staff",
       notes: [it("The employment plan comes after the assessment. It sets a short-term goal, often the training, and a long-term goal, almost always employment.", R.mgr),
               it("All providers must offer education and/or work experience.", R.mgr)],
       plan: [it("New this year: every provider must also offer job retention.", R.mgr)] },
-    { id: "v_support", lane: 4, col: 15, type: "step", sys: "SNAP Works", label: "Offers supportive services before enrollment; logs reimbursements as they’re used",
+    { id: "v_support", lane: 4, col: 15, type: "step", sys: "E&T system", label: "Offers supportive services before enrollment; logs reimbursements as they’re used",
       who: "Provider staff",
       notes: [it("Providers enter each reimbursement with the amount, who received it, the reason, case notes, and supporting documents. This links to the invoicing map.", R.mgr)] },
-    { id: "v_hours", lane: 4, col: 17, type: "step", sys: "SNAP Works", label: "Enters each person’s hours in SNAP Works every month",
+    { id: "v_hours", lane: 4, col: 17, type: "step", sys: "E&T system", label: "Enters each person’s hours in the E&T system every month",
       who: "Provider staff",
-      notes: [it("Each month, the provider enters each participant’s hours in SNAP Works. Monthly hours come last in the order SNAP Works sets: orientation, assessment, employment plan, component enrollment, then monthly hours.", R.mgr),
+      notes: [it("Each month, the provider enters each participant’s hours in the E&T system. Monthly hours come last in the order the E&T system sets: orientation, assessment, employment plan, component enrollment, then monthly hours.", R.mgr),
               it("Providers report ABAWD status and tell people when the program’s hours (about 20 a week) fall short, so they can add other activities.", R.dir),
-              it("LA Works consultants review these hours in the monthly component report and ask providers about months with no hours.", R.dir + "; " + R.mgr)] },
+              it("Workforce Development consultants review these hours in the monthly component report and ask providers about months with no hours.", R.dir + "; " + R.mgr)] },
     { id: "v_retry", lane: 4, col: 18, row: 1, type: "step", label: "Encouraged to keep trying to reach someone who stops coming for a full month before closing them out",
       who: "Provider staff",
-      notes: [it("LA Works encourages providers to keep contacting someone for a full calendar month, in case benefits or issues at home are the cause.", R.mgr)],
-      works: [it("LA Works encourages providers to keep trying for a full month instead of closing someone out after one missed appointment.", R.mgr)] },
+      notes: [it("Workforce Development encourages providers to keep contacting someone for a full calendar month, in case benefits or issues at home are the cause.", R.mgr)],
+      works: [it("Workforce Development encourages providers to keep trying for a full month instead of closing someone out after one missed appointment.", R.mgr)] },
     { id: "v_retain", lane: 4, col: 22, type: "step", label: "Provides job retention for at least 30 days, up to 90",
       who: "Provider staff",
       notes: [it("New this year, every provider must offer job retention.", R.mgr)],
       pain: [it("Thoroughness varies. A few providers are very thorough, while others check in weekly or monthly.", R.mgr)],
-      plan: [it("LA Works is discussing expanding retention, which would need approval from the Food and Nutrition Service.", R.mgr)] },
+      plan: [it("Workforce Development is discussing expanding retention, which would need approval from the Food and Nutrition Service.", R.mgr)] },
   ];
 
   // kind: flow | loop (decline) | alt (other way in)
@@ -703,47 +711,49 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
   // staff estimates that cover a stretch of the journey, not a single step: drawn as a bracket across that stretch
   var SPANS = [{ id: "span-referral-assessment", from: "p_wait", to: "p_needs",
     title: "STAFF ESTIMATE",
-    text: "About 2–3% of 52,000 referrals reach assessment. This covers the whole stretch from referral to assessment; it doesn’t show where in that stretch people are lost." }];
+    text: "About 2–3% of last year’s direct referrals (tens of thousands) reach assessment. This covers the whole stretch from referral to assessment; it doesn’t show where in that stretch people are lost." }];
   var ACROSS = {
     works: [
-      { t: "E&T is part of the eligibility interview, with a script and no extra paperwork.", by: R.elig + "; " + R.ldh, n: ["e_script", "p_interview"] },
+      { t: "E&T is part of the eligibility interview, with a script and no extra paperwork.", by: R.elig + "; " + R.hs, n: ["e_script", "p_interview"] },
       { t: "Staff reported stronger engagement and enrollment among people who independently seek E&T and receive a warm handoff.", by: R.dir, n: ["p_d3", "l_email", "a_walk"] },
-      { t: "The state-built SNAP E&T unit calls people who fall through the cracks.", by: R.elig, n: ["e_unit"] },
-      { t: "ABAWD rules are repeated at the interview, in notices, and by providers.", by: R.ldh + "; " + R.elig + "; " + R.dir, n: ["e_rights"] },
+      { t: "Human Services’ SNAP E&T unit calls people who fall through the cracks.", by: R.elig, n: ["e_unit"] },
+      { t: "ABAWD rules are repeated at the interview, in notices, and by providers.", by: R.hs + "; " + R.elig + "; " + R.dir, n: ["e_rights"] },
       { t: "Monthly reports let consultants spot participants with no hours.", by: R.dir + "; " + R.mgr, n: ["l_review"] },
-      { t: "LDH and LA Works talk constantly and meet regularly.", by: R.elig + "; " + R.con + "; " + R.mgr, n: ["e_auth", "l_cap"] },
-      { t: "Providers have access to SNAP Works, so they can check right away whether someone is already enrolled in SNAP.", by: R.mgr + "; feedback on the map", n: ["v_walkin", "p_d2"] }
+      { t: "Human Services and Workforce Development talk constantly and meet regularly.", by: R.elig + "; " + R.con + "; " + R.mgr, n: ["e_auth", "l_cap"] },
+      { t: "Providers have access to the E&T system, so they can check right away whether someone is already enrolled in SNAP.", by: R.mgr + "; feedback on the map", n: ["v_walkin", "p_d2"] }
     ],
     pain: [
       { t: "The provider’s first call confuses people. They don’t recall E&T and ask whether their benefits are at risk.", by: R.dir + "; " + R.elig + "; " + R.con, n: ["p_call", "p_pick"] },
       { t: "Two weeks or more can pass between the interview and the first call.", by: R.mgr, n: ["p_wait", "v_call"] },
-      { t: "The interview script doesn’t check prerequisites, so people pick programs they can’t enter.", by: R.elig + "; " + R.ldh + "; " + R.mgr, n: ["e_script", "p_pick", "p_needs"] },
-      { t: "People who lose SNAP or find work stop attending, and LA Works can’t see the benefit outcome.", by: R.mgr + "; " + R.dir, n: ["p_attend", "e_update"] },
-      { t: "Rural parishes have little physical access and rideshare.", by: R.mgr, n: ["p_support"] },
+      { t: "The interview script doesn’t check prerequisites, so people pick programs they can’t enter.", by: R.elig + "; " + R.hs + "; " + R.mgr, n: ["e_script", "p_pick", "p_needs"] },
+      { t: "People who lose SNAP or find work stop attending, and Workforce Development can’t see the benefit outcome.", by: R.mgr + "; " + R.dir, n: ["p_attend", "e_update"] },
+      { t: "Rural counties have little physical access and rideshare.", by: R.mgr, n: ["p_support"] },
       { t: "A second provider can’t see the first provider’s assessment.", by: R.mgr, n: ["p_needs", "v_assess"] },
       { t: "Someone eager to start now has to wait until their SNAP is approved before they can be referred.", by: "Feedback on the map", n: ["v_walkin", "p_d2"] },
       { t: "Providers often see the same potential participants come through repeatedly.", by: "Provider interviews", n: ["v_task", "p_call"] },
       { t: "Referrals carry little beyond a checked interest box: no case notes on how interested the person is or what exactly they want. Additional screening and better case notes were named as areas for improvement.", by: "Provider interviews", n: ["v_task", "e_script"] },
-      { t: "SNAP case managers and SNAP E&T case managers don’t talk to one another, so providers expressed a greater need for coordination across case managers.", by: "Provider interviews", n: ["e_update", "v_hours"] },
+      { t: "SNAP caseworkers and E&T case managers don’t talk to one another, so providers expressed a greater need for coordination across case managers.", by: "Provider interviews", n: ["e_update", "v_hours"] },
       { t: "Case managers are often unresponsive or slow to respond while providers work through enrollment, confirm eligibility, and complete the needed paperwork.", by: "Provider interviews", n: ["e_rrscreen", "v_rryes", "v_enroll"] }
     ],
     plan: [
       { t: "An automatic alert to the caseworker when an ABAWD logs under 80 hours starts this fiscal year.", by: R.mgr, n: ["e_abawd"] },
-      { t: "Prerequisites added to the provider list, worker training, and possibly building them into provider selection.", by: R.ldh + "; " + R.mgr, n: ["e_script"] },
+      { t: "Prerequisites added to the provider list, worker training, and possibly building them into provider selection.", by: R.hs + "; " + R.mgr, n: ["e_script"] },
       { t: "Every provider must now offer job retention, and expanding it is under discussion.", by: R.mgr, n: ["v_enroll", "p_retain", "v_retain"] },
-      { t: "Integrated case management is envisioned, not yet in place for SNAP E&T.", by: R.ldh + "; " + R.dir, n: ["a_walk"] }
+      { t: "Integrated case management is envisioned, not yet in place for SNAP E&T.", by: R.hs + "; " + R.dir, n: ["a_walk"] }
     ]
   };
   var TIMES = [
     ["Eligibility interview", "About 30 to 45 minutes or more", R.mgr + "; " + R.dir, "p_interview"],
-    ["Sending proof", "At least 10 days; accepted through day 30", R.ldh, "p_interview"],
-    ["Interview to authorization", "Same day when verification is in; often about a week", R.mgr + "; " + R.ldh, "e_auth"],
+    ["Sending proof", "At least 10 days; accepted through day 30", R.hs, "p_interview"],
+    ["Interview to authorization", "Same day when verification is in; often about a week", R.mgr + "; " + R.hs, "e_auth"],
     ["Referral to first call", "Within 10 days; a busy virtual provider may take 8 to 9", R.mgr, "v_call"],
     ["Starting a component", "Next day with virtual providers; at set cohort dates for most colleges", R.mgr, "p_begin"],
     ["Trying to reach a no-show", "Providers are encouraged to keep trying for a full calendar month before closing someone out", R.mgr, "v_retry"],
     ["Job retention", "At least 30 days, up to 90", R.mgr, "v_retain"],
     ["Regaining lost benefits", "30 days of participation", R.mgr, "p_attend"]
   ];
+  ["works", "pain", "plan"].forEach(function (k) { ACROSS[k].forEach(function (x) { x.by = uniq(x.by); }); });
+  TIMES.forEach(function (r) { r[2] = uniq(r[2]); });
 
   /* ---------- map text in the invoicing-map format: bold title, one line, who ---------- */
   var TITLE = {
@@ -756,7 +766,7 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
     l_consult: "Provider check-ins", l_review: "Monthly component review",
     a_walk: "AJC walk-in",
     v_walkin: "Provider walk-in", v_rryes: "Reverse referral", v_rrno: "Points to the application", v_task: "Sees the referral task",
-    v_call: "First contact", v_delink: "Delinks the referral", v_orient: "Holds orientation", v_assess: "Needs assessment in SNAP Works", v_determ: "Provider determination", v_fitinfo: "Explains the program to check fit",
+    v_call: "First contact", v_delink: "Delinks the referral", v_orient: "Holds orientation", v_assess: "Needs assessment in the E&T system", v_determ: "Provider determination", v_fitinfo: "Explains the program to check fit",
     v_enroll: "Employment plan and enrollment", v_support: "Supportive services", v_hours: "Logs monthly hours", v_retain: "Provides job retention"
   };
   // short on-map versions of each finding, same order as the full items (full text stays in the detail panel)
@@ -767,13 +777,13 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
     p_needs: { pain: ["If sent to a 2nd provider, the person has to repeat the assessment"] },
     p_findjob: { pain: ["Often stop responding once they have a job, so the provider may not know"] },
     
-    p_support: { pain: ["Rural parishes have few sites and little rideshare, so getting to training is hard"] },
+    p_support: { pain: ["Rural counties have few sites and little rideshare, so getting to training is hard"] },
     p_wait: { pain: ["Up to 2+ weeks with no contact after the interview, so interest fades"] },
     e_rights: { works: ["ABAWD rules repeated at every touchpoint"] },
-    e_script: { works: ["Script and module built into the interview"], pain: ["The script doesn’t check prerequisites, like a license for CDL", "System fixes are slow: a change requested in 2024 is still pending"], plan: ["Prerequisites on the provider list and worker training; later in the system (~$250K)"] },
-    e_unit: { works: ["State-built unit catches people who fall through"] },
+    e_script: { works: ["Script and module built into the interview"], pain: ["The script doesn’t check prerequisites, like a license for CDL", "System fixes are slow: a change requested more than a year ago is still pending"], plan: ["Prerequisites on the provider list and worker training; later in the system (a six-figure cost)"] },
+    e_unit: { works: ["Dedicated unit catches people who fall through"] },
     e_abawd: { plan: ["New this fiscal year: automatic caseworker task"] },
-    e_update: { pain: ["LA Works can’t see whether someone lost SNAP, so it can’t tell why they stopped", "No count of ABAWDs who lose SNAP for missing hours"] },
+    e_update: { pain: ["Workforce Development can’t see whether someone lost SNAP, so it can’t tell why they stopped", "No count of ABAWDs who lose SNAP for missing hours"] },
     l_email: { works: ["People who reach out this way enroll more often"] },
     l_cap: { works: ["Can pause referrals to a backlogged provider"] },
     l_review: { works: ["Monthly report flags people with no hours"] },
@@ -790,7 +800,7 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
   SHORT.d_attend = { pain: ["Got a job and stopped coming, often without telling the provider", "Lost interest, or the training wasn’t what they wanted", "Lost SNAP, or is no longer an ABAWD and not required to take part"] };
   SHORT.d_commit = { pain: ["Expectations weren’t clear, so the requirements come as a surprise", "The training doesn’t match what they’re interested in", "No remote option, and they can’t get to an in-person site"] };
   SHORT.v_retry = { works: ["Keeps trying for a month instead of closing someone out"] };
-  // the biggest drop-offs, as staff described them on Oct 6
+  // the biggest drop-offs, as staff described them
   var FLAG = {
     d_fit: ["MAJOR DROP-OFF", "CDL example: about half lack a license"]
   };
@@ -1145,7 +1155,7 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
     var gN = el("g", null, mapSvg);
     NODES.forEach(function (n) {
       var P = n.P, num = PNUM[n.id];
-      var g = el("g", { "class": "node " + (P ? "pn" : "other") + (n.id === selected ? " sel" : ""), id: "step-" + n.id, tabindex: 0, role: "button", "data-id": n.id, "data-doors": (n.doors || []).join(","), "aria-label": (num ? "Step " + num + ": " : "") + (n.title ? n.title + ". " : "") + n.label + " (" + LANES[n.lane].title + ")" }, gN);
+      var g = el("g", { "class": "node " + (P ? "pn" : "other") + (n.id === selected ? " sel" : ""), id: "step-" + n.id, tabindex: 0, role: "button", "data-id": n.id, "data-doors": (n.doors || []).join(","), "aria-label": (num ? "Step " + num + ": " : "") + (n.title ? n.title + ". " : "") + n.label + " (" + laneName(LANES[n.lane]) + ")" }, gN);
       var x0 = n.x - n.w / 2, y0 = n.y - n.h / 2;
       if (n.type === "decision") {
         el("path", { "class": "shape", d: "M" + n.x + "," + y0 + " L" + (n.x + n.w / 2) + "," + n.y + " L" + n.x + "," + (y0 + n.h) + " L" + x0 + "," + n.y + " Z", fill: P ? C.paper : C.other, stroke: P ? C.blue2 : C.grey, "stroke-width": P ? 4 : 1.25 }, g);
@@ -1236,10 +1246,12 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
       el("rect", { x: 0, y: g.top, width: LANE_W, height: g.h, fill: s.fill }, laneSvg);
       if (i) el("rect", { x: 0, y: g.top, width: LANE_W, height: SEP, fill: C.paper }, laneSvg);
       if (s.accent) el("rect", { x: 0, y: g.top, width: 10, height: g.h, fill: s.accent }, laneSvg);
+      var al = lane.ag ? wrap(lane.ag, "700 16px " + FONT, LANE_W - 40) : [], aH = al.length ? al.length * 20 + 4 : 0;
       var tl = wrap(lane.title, "700 21px " + FONT, LANE_W - 40), sl = wrap(lane.sub, "400 14px " + FONT, LANE_W - 40);
-      var total = tl.length * 25 + 6 + sl.length * 18, ty = g.top + SEP / 2 + g.h / 2 - total / 2 + 19;
-      tl.forEach(function (l, j) { txt(laneSvg, LANE_W / 2 + (s.accent ? 5 : 0), ty + j * 25, l, null, 21, 700, s.text, { "text-anchor": "middle" }); });
-      sl.forEach(function (l, j) { txt(laneSvg, LANE_W / 2 + (s.accent ? 5 : 0), ty + tl.length * 25 + 6 + j * 18, l, null, 14, 400, s.text, { "text-anchor": "middle" }); });
+      var total = aH + tl.length * 25 + 6 + sl.length * 18, y0 = g.top + SEP / 2 + g.h / 2 - total / 2, cx = LANE_W / 2 + (s.accent ? 5 : 0);
+      al.forEach(function (l, j) { txt(laneSvg, cx, y0 + 15 + j * 20, l, null, 16, 700, s.text, { "text-anchor": "middle" }); });
+      tl.forEach(function (l, j) { txt(laneSvg, cx, y0 + aH + 19 + j * 25, l, null, 21, 700, s.text, { "text-anchor": "middle" }); });
+      sl.forEach(function (l, j) { txt(laneSvg, cx, y0 + aH + 19 + tl.length * 25 + 6 + j * 18, l, null, 14, 400, s.text, { "text-anchor": "middle" }); });
     });
 
     applyZoom();
@@ -1385,6 +1397,7 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
   /* ---------- detail panel ---------- */
   var detail = document.getElementById("detail");
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function agb(s) { return esc(s).replace(/(Human Services|Workforce Development)/g, "<b>$1</b>"); }
   function list(title, cls, icon, items) {
     if (!items || !items.length) return "";
     return '<section class="' + cls + '"><h4>' + icon + esc(title) + '</h4><ul class="items">' + items.map(function (x) {
@@ -1409,8 +1422,8 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
   function stepName(n) { return (PNUM[n.id] ? "Step " + PNUM[n.id] + " · " : "") + (n.title || n.label); }
   function renderLinkDetail(e) {
     var a = byId[e[0]], b = byId[e[1]], o = e[2] || {}, s = stageOf(a);
-    var facts = '<div><dt>From</dt><dd>' + esc(stepName(a)) + ' <span class="muted">(' + esc(LANES[a.lane].title) + ")</span></dd></div>" +
-      '<div><dt>To</dt><dd>' + esc(stepName(b)) + ' <span class="muted">(' + esc(LANES[b.lane].title) + ")</span></dd></div>" +
+    var facts = '<div><dt>From</dt><dd>' + esc(stepName(a)) + ' <span class="muted">(' + agb(laneName(LANES[a.lane])) + ")</span></dd></div>" +
+      '<div><dt>To</dt><dd>' + esc(stepName(b)) + ' <span class="muted">(' + agb(laneName(LANES[b.lane])) + ")</span></dd></div>" +
       '<div><dt>Type</dt><dd>' + esc(linkKind(e)) + (o.label ? ", marked “" + esc(o.label) + "”" : "") + "</dd></div>" +
       (e.door ? '<div><dt>Way in</dt><dd>Door ' + e.door + " · " + esc(DOORNAME[e.door]) + "</dd></div>" : "");
     detail.innerHTML =
@@ -1423,8 +1436,8 @@ footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--blue20
     if (byLink[selected]) { renderLinkDetail(byLink[selected]); return; }
     var n = byId[selected], s = stageOf(n), idx = ORDER.indexOf(n);
     var kind = { exit: "Leaves the journey", start: "Start", end: "End", decision: "Decision", system: "Step in a system", step: "Step" }[n.type];
-    var facts = '<div><dt>Who</dt><dd>' + esc(n.who || LANES[n.lane].title) + "</dd></div>" +
-      '<div><dt>Lane</dt><dd>' + esc(LANES[n.lane].title) + "</dd></div>" +
+    var facts = '<div><dt>Who</dt><dd>' + agb(n.who || laneName(LANES[n.lane])) + "</dd></div>" +
+      '<div><dt>Lane</dt><dd>' + agb(laneName(LANES[n.lane])) + "</dd></div>" +
       (n.doors ? '<div><dt>' + (n.doors.length > 1 ? "Ways in" : "Way in") + '</dt><dd>' + esc(n.doors.map(function (d) { return DOORNAME[d]; }).join("; ")) + "</dd></div>" : "") +
       (n.sys ? '<div><dt>System</dt><dd>' + esc(n.sys.replace(/ · /g, ", ")) + "</dd></div>" : "") +
       (FLAG[n.id] ? '<div><dt>Drop-off</dt><dd>' + esc(FLAG[n.id][0].charAt(0) + FLAG[n.id][0].slice(1).toLowerCase() + ": " + FLAG[n.id][1]) + "</dd></div>" : "") +
